@@ -1,142 +1,145 @@
-# Architecture Daily — Friday 04 December 2026
+# Architecture Daily — Saturday 05 December 2026
 
-**Headline:** FabLab_DArch at the University of Palermo is now an Authorized RhinoFabStudio
+**Headline:** Carbon-in-Mind Design: How AI Agents Help Engineers Cut Embodied Carbon Early - Construction & Property News
 
-_30 new relevant items from 781 fetched · ranked for: computational · agentic · fabrication · sustainability · ecology · resilience · retrofit · research · tools · jobs · keyword-ranked_
+_30 new relevant items from 838 fetched · ranked for: computational · agentic · fabrication · sustainability · ecology · resilience · retrofit · research · tools · jobs · keyword-ranked_
 
 ## ⭐ Top 5 today
 
-1. ★★★ **[FabLab_DArch at the University of Palermo is now an Authorized RhinoFabStudio](https://blog.rhino3d.com/2026/12/fablabdarch-at-university-of-palermo-is.html)** — Rhino News
-2. ★★★ **[food4Rhino webinar: NodePen - Run Grasshopper from anywhere, even Rhino!](https://blog.rhino3d.com/2026/12/food4rhino-webinar-nodepen-run.html)** — Rhino News
-3. ★★★ **[Rhino 9 webinar by icreatia (in Spanish) - Dec 10, 2026 at 4PM CET](https://blog.rhino3d.com/2026/12/rhino-9-webinar-by-icreatia-in-spanish.html)** — Rhino News
-4. ★★☆ **[DDN Details Infinia’s Role in NVIDIA’s Reference Design for AI Agents - HPCwire](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWnpKYm0tWDc5SVhaY2RmbTNsRGl1YmhmV1ctLTgtMnFLUTNqbmRwZmhPeTJpY2gtekt5T0o5eTRxczl5bDVrMGFfUlJ6VXhtVjE1ek9TWWhhYk5VZ05hS1F5aFFSeGlyNGc5dGJZTnN1d3h4bnZCTnl1Y0EwTEtJakRFX2gwUEJOeERwOXRHNnJFRWZNWDNFcXBVaWRlMzJMUVFJcDZWcE1QaW5BMHBBTTA1UzI5NW5w?oc=5)** — Google News – AI agents architecture
-5. ★★☆ **[Correlational versus Causal AI Models for Occupant Behavior and Cooling Energy Use: From Prediction to Counterfactual Simulation](https://www.sciencedirect.com/science/article/pii/S0360132326014745?dgcid=rss_sd_all)** — Building and Environment (journal)
+1. ★★★ **[Carbon-in-Mind Design: How AI Agents Help Engineers Cut Embodied Carbon Early - Construction & Property News](https://news.google.com/rss/articles/CBMisAFBVV95cUxQTEJEZUJ0d0dWVHNWY2tfelhNOEs5WjNmb1JLclQ3NzhvbWo5dTlZTXc2eldhRFBwYjE2aE5ReHpnbTd0T0NKM0ZrWEFqZVJUVUNYdkp3UjZWVDhFclNsb2JzdU5QbzBlak1SNlNySjJtTE9pMmQzWmVreHo1WjFpYmpZbVJuQTRSZENoMGl0NVdlN2ZXdlVJdHVmRE5MZzY5OG5jcjRrRHkzMVUxdzUxNA?oc=5)** — Google News – mass timber & low carbon
+2. ★★☆ **[HPE advances agentic AI with NVIDIA to give enterprises control over AI agents, data, and token costs - iTWire](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQ1U2dlhBclJaZ1BtTHY1OWRaSmQtRm5HcUpwMS0wV1lPN3YxeFNrYnEzaGw3c21CbVNPektTV2ZUSkhXMy11NVJJVmRydWNPRnloUVZXWGFMZm9BNkpFeGpoRkhJMjU1UTl0ckc0V3ZQMTNvWGtHbVZ4ZmpMRGc5QjMxck44RzlKZGN3LTVTYmUtRzZGYlpjOFNSZHdoR0RKY0VuNXZ0LUZuVFNvZ2cwT2JFOUM5NXBPc3VDTHZ1cTBIQ1JWOXVRbTBPWXRRX2hER253d1gtV1ljUTlscnhr?oc=5)** — Google News – AI agents architecture
+3. ★★☆ **[Looking for a Six-Figure Salary? Explore These New Jersey Job Openings - Jersey Digs](https://news.google.com/rss/articles/CBMimAFBVV95cUxONUJobHhmUGlyaWJjYkR6TDlLRXYtSVV2M3BpZTZtX3ZZS1BySFFuckVYVkdkeHZkY1dUR2RmRlBFZFhsdUdkMHNMUHZ5SmN1Ni1fRks5dTh6MXMxOWk1SEIwV09QNXJsNzBGdmk5Nk1fU21xRDB5YzRXNEJLNXFsWDBjYzJGRE5LYThpcWFSOVExXy1VSl9RdA?oc=5)** — Google News – architecture jobs market
+4. ★★☆ **[From human-in-the-loop to human-on-the-loop: An AI agent architecture for proactive planning - Supply Chain Management Review](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR2U3bW5uV19HQ2huVkNRSFYwdXNfcHhITjVRVnJUR29JeEpHYlRvblhmNV9tclh3TV9Zd0VDQWdUSkJGSVY0ZmViYTFrMGkxT1paS19NWlBBTW5faW54UkVkdmEtS2pRUTluSUczZDREZFQzZmhVVXV5eVlVM1dLSDFyZTRZZVFFWFZGN0JNcnhsQmIyU0I4WlVqUUZwSVlTRm1VUGoxOW5qdDJRdUNCVXZDOEUwU0VvRjRV?oc=5)** — Google News – AI agents architecture
+5. ★★☆ **[Combining LLM Agents and Edge AI on Raspberry Pi - Hackster.io](https://news.google.com/rss/articles/CBMiogFBVV95cUxPeUxnTnVIenFjZThPeGF6SGx6eG5ZT2RCdHktUHpodk8xTmxna2pmMTFsTkU2SGgwemNuaVBuRFdMZjJmcVlYNmROM0dhYU43MjFMdEExQnh5WlY1eWJ4ZmR3M0d2UHNkLTNQcDdydUFJZEZzMnFndF93U0hEd29sYm8tNTc0YzV4amdlSXRtUU1wUEthYlN1eHNvLTFxVHpLQ3c?oc=5)** — Google News – AI agents architecture
 
 ## 💡 Suggestions
 
-- Read first: [FabLab_DArch at the University of Palermo is now an Authorized RhinoFabStudio](https://blog.rhino3d.com/2026/12/fablabdarch-at-university-of-palermo-is.html) (Rhino News)
-- Read first: [food4Rhino webinar: NodePen - Run Grasshopper from anywhere, even Rhino!](https://blog.rhino3d.com/2026/12/food4rhino-webinar-nodepen-run.html) (Rhino News)
-- Read first: [Rhino 9 webinar by icreatia (in Spanish) - Dec 10, 2026 at 4PM CET](https://blog.rhino3d.com/2026/12/rhino-9-webinar-by-icreatia-in-spanish.html) (Rhino News)
-- Check the hiring section: 2 item(s) mention jobs or careers.
+- Read first: [Carbon-in-Mind Design: How AI Agents Help Engineers Cut Embodied Carbon Early - Construction & Property News](https://news.google.com/rss/articles/CBMisAFBVV95cUxQTEJEZUJ0d0dWVHNWY2tfelhNOEs5WjNmb1JLclQ3NzhvbWo5dTlZTXc2eldhRFBwYjE2aE5ReHpnbTd0T0NKM0ZrWEFqZVJUVUNYdkp3UjZWVDhFclNsb2JzdU5QbzBlak1SNlNySjJtTE9pMmQzWmVreHo1WjFpYmpZbVJuQTRSZENoMGl0NVdlN2ZXdlVJdHVmRE5MZzY5OG5jcjRrRHkzMVUxdzUxNA?oc=5) (Google News – mass timber & low carbon)
+- Read first: [HPE advances agentic AI with NVIDIA to give enterprises control over AI agents, data, and token costs - iTWire](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQ1U2dlhBclJaZ1BtTHY1OWRaSmQtRm5HcUpwMS0wV1lPN3YxeFNrYnEzaGw3c21CbVNPektTV2ZUSkhXMy11NVJJVmRydWNPRnloUVZXWGFMZm9BNkpFeGpoRkhJMjU1UTl0ckc0V3ZQMTNvWGtHbVZ4ZmpMRGc5QjMxck44RzlKZGN3LTVTYmUtRzZGYlpjOFNSZHdoR0RKY0VuNXZ0LUZuVFNvZ2cwT2JFOUM5NXBPc3VDTHZ1cTBIQ1JWOXVRbTBPWXRRX2hER253d1gtV1ljUTlscnhr?oc=5) (Google News – AI agents architecture)
+- Read first: [Looking for a Six-Figure Salary? Explore These New Jersey Job Openings - Jersey Digs](https://news.google.com/rss/articles/CBMimAFBVV95cUxONUJobHhmUGlyaWJjYkR6TDlLRXYtSVV2M3BpZTZtX3ZZS1BySFFuckVYVkdkeHZkY1dUR2RmRlBFZFhsdUdkMHNMUHZ5SmN1Ni1fRks5dTh6MXMxOWk1SEIwV09QNXJsNzBGdmk5Nk1fU21xRDB5YzRXNEJLNXFsWDBjYzJGRE5LYThpcWFSOVExXy1VSl9RdA?oc=5) (Google News – architecture jobs market)
+- Check the hiring section: 7 item(s) mention jobs or careers.
 
 ## 🧭 Evaluation
 
-- Busiest topics today: Agentic / AI architecture (16), Sustainability & low carbon (13), Retrofit & adaptive reuse (8)
+- Busiest topics today: Agentic / AI architecture (19), Sustainability & low carbon (7), Hiring & careers (7)
 - Ranking is keyword-based. Add an ANTHROPIC_API_KEY secret to get AI summaries and a critical evaluation.
 
 ## 💼 Hiring & careers
 
-- ★★☆ [Kai-Fu Lee now thinks AI will take far more than 40% of jobs: ‘That’s a very conservative estimate’ - Fortune](https://news.google.com/rss/articles/CBMihgFBVV95cUxQNWhPNTM3SjdJSnZhTWw1TFhTRFpzRUpMNnhFNEVrUDNlM2dRUHRZeTRvZUZ3eV9sUjFfTTJwVjB2QmhweGdaLVlZRXp0Si1vT1pSZER5cXdNNXB1dUtSUWFJYzh4cDJMVlNiTTcwWFcxMzU1R2R6QjVERWVMam5PVl9Edzg0UQ?oc=5) — Google News – architecture jobs market  
-  Kai-Fu Lee now thinks AI will take far more than 40% of jobs: ‘That’s a very conservative estimate’ Fortune  
-  <sub>Hiring & careers, Agentic / AI architecture · score 16.5</sub>
-- ★★☆ ['Alone, together': The world’s largest architecture firm on why AI is making offices more valuable, not less - Fortune](https://news.google.com/rss/articles/CBMic0FVX3lxTFB4Q0JBWERuUDZuTWxUN3E3ekZUeGlWaDhoY2NaUEVLcmlDUjMxWmtRVlZheTRiQ3hRaXRzbElndTZXSHdub3JTdHpSdWtjQkdBSEVPSjZUOVlPWHNsa2ZvaTg4OF9qdS1vcjJtR3JGcVAzM2s?oc=5) — Google News – architecture jobs market  
-  'Alone, together': The world’s largest architecture firm on why AI is making offices more valuable, not less Fortune  
+- ★★☆ [‘Alone, together’: The world’s largest architecture firm on why AI is making offices more valuable, not less - Fortune](https://news.google.com/rss/articles/CBMic0FVX3lxTFB4Q0JBWERuUDZuTWxUN3E3ekZUeGlWaDhoY2NaUEVLcmlDUjMxWmtRVlZheTRiQ3hRaXRzbElndTZXSHdub3JTdHpSdWtjQkdBSEVPSjZUOVlPWHNsa2ZvaTg4OF9qdS1vcjJtR3JGcVAzM2s?oc=5) — Google News – architecture jobs market  
+  ‘Alone, together’: The world’s largest architecture firm on why AI is making offices more valuable, not less Fortune  
   <sub>Hiring & careers, Agentic / AI architecture · score 13.5</sub>
+- ★☆☆ [Killing 2 AM Batch Jobs and 3-Day QA With Dagster, Snowflake, and Iceberg - HackerNoon](https://news.google.com/rss/articles/CBMimgFBVV95cUxPY2ZrLUhZbEdaMkRRSWMzRDVCODcwdkdNZjRjbWY3MzZ3OVN3RGlsZ0lJV1J3QWJmTXZLNnpJSFhOMWtDdU9OYnF5VFA3OVJWcjRMZzFseFdTZnRaWnY2b0ZNN3lMVXc4YzFuYk1RWXNDY3cyWkx5Z3RFMmZGS1lUOHctd2F5eXJMWXd1b1otdzQ5Yk80STRxV2lB?oc=5) — Google News – architecture jobs market  
+  Killing 2 AM Batch Jobs and 3-Day QA With Dagster, Snowflake, and Iceberg HackerNoon  
+  <sub>Hiring & careers · score 10.5</sub>
+- ★☆☆ [Proposed WTC to boost trade, create jobs: CM - The Times of India](https://news.google.com/rss/articles/CBMixwFBVV95cUxPRl9wbFJsOU96R2xVaEx1eXhsam9ydDZLanBOY3E2QXAyVUE2SlloZ3UyQVpzVmpZbzYwbUFrZWJ5Uy1SMTNLN0VXc09KMTVmUmNLV1VhTFhHRFhjR2N0eWhrZGZfeGxvR3NfNUx3blFhQ2xrRVh6THpkY3dvU2p3U093enp1clBsRmxBdUtQaFVUZHNHQV82T014c3paU2tPNGRSaVJlSlllWXRxaC15SHJCVnhXR04xcGNDdnBZNTZfUjYxcW1B0gG7AUFVX3lxTE1jRkNiZTl2TzlQU0VfOG5PaDhzam9tdzJNMk5YUDVVbEducjBfUXJJZ0tfa0FEbE45enFiQUVjY2NURjFtR2p0dl94QmJtcFE4cEY3MWJockNXY0FfMWRudzB4bDVuOG9sdE1UeUNtQ1h4UlpvUU9fbjJJSHVYUnlsOTIxWU9vdW1EYVVIOG1IYTRadE5rVzlucXZZRGlISUlCQnpDS1dlcmlzU28zLWF4UC11M2xrcXlpb00?oc=5) — Google News – architecture jobs market  
+  Proposed WTC to boost trade, create jobs: CM The Times of India  
+  <sub>Hiring & careers · score 10.5</sub>
 
 ## 🤖 Agentic / AI architecture
 
-- ★★☆ [OpenAI brings Dots AI agents to the $20 ChatGPT Plus tier - Crypto Briefing](https://news.google.com/rss/articles/CBMib0FVX3lxTFBtY3dNTlBSSHRXeHpoRmRNX0xrZkZubjRVRUI2azVQVmVFbWhzVUdXeWV0emFqX1psMHpQZUNGUzVXbXRpbHUySDExNW1CZ3hBLW5WTVk0WUlORTU4ckhYX3dEdkltUmRCVDRTcTJwUQ?oc=5) — Google News – AI agents architecture  
-  OpenAI brings Dots AI agents to the $20 ChatGPT Plus tier Crypto Briefing  
-  <sub>Agentic / AI architecture · score 18</sub>
-- ★★☆ [Xiaocaixia Secures Seed Round Financing: China’s First Domestic Financial & Taxation AI Agent for OPC and Small-Scale Enterprise Owners - 36氪](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xYzgtOU9KWkptT3poc01kOGZ5Wmx2WS10S3BRbFU2MW5mbDhBS2hKNUUwdGQwY3k4WGQxdTFta0NNS05KalozVldjTk9fTGtkTndB?oc=5) — Google News – AI agents architecture  
-  Xiaocaixia Secures Seed Round Financing: China’s First Domestic Financial & Taxation AI Agent for OPC and Small-Scale Enterprise Owners 36氪  
+- ★★☆ [AICon Beijing 2026 Official Opening | 13 Themed Tracks & 58 Expert Sessions Solve Real-World Agent Production Deployment Challenges as AI Takes Over Core Work Responsibilities - 36氪](https://news.google.com/rss/articles/CBMiU0FVX3lxTE05WWVxTVJwN2tmMzFvMVdlVjRhME0tdjdCeUMzbmI0X1IyZnVZeHgzcGpMWjlSLVlhWW02Q3QxalJzaUxRU0dEcWE3WkZMNm1nNTdN?oc=5) — Google News – AI agents architecture  
+  AICon Beijing 2026 Official Opening | 13 Themed Tracks & 58 Expert Sessions Solve Real-World Agent Production Deployment Challenges as AI Takes Over Core Work Responsibilities 36氪  
+  <sub>Agentic / AI architecture, Hiring & careers · score 16.5</sub>
+- ★★☆ [Starburst Introduces Nitro, a Next-Gen Query Engine for the Agentic AI Era - HPCwire](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWGE2eXZKTUpxSHgzNVYxZk5lS0xYeFF6STdleFJHY0VHZDBhNWJkVE1IenMtTllBcUx1V1pNNlRkTjkweWtGeTZRdWtNcUFITEhfVlNQeGtycXUtZEh1QTlEaVM5WmVLbUJ6M0pSa0VuOGlmSm9hdEpZWk43d2MzYWtWQXVIc0Qyc3R1OHhURVFFQTQ3aVJObDNQT0lsbmJvU2YwMXFBbmZOaFBVU3RTYmNOTXNzMmlUTFMzek9UVzY?oc=5) — Google News – AI agents architecture  
+  Starburst Introduces Nitro, a Next-Gen Query Engine for the Agentic AI Era HPCwire  
   <sub>Agentic / AI architecture · score 16.5</sub>
-- ★★☆ [A Runbook Is Not a Prompt: Designing Safer AI Agents for Infrastructure Operations - HackerNoon](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSTZESmk1QWxkUTR1aHhCY0s4d1lnZ3d2WmJ4dnMyZnN3SFY4aTRfeTRHeWhFTVhDX3FTYXozdUJSano1WlpsWlc1d0ZBMkZvOEgxZHBONXJCeHVqX2RJR0pYN010MWtSeldjbmptV3hzYTl1bHJzbmxqR3pBb2NwTGtWZWVEMlQ5WjJDemxnbGN6R2toU2VKUVItMm52Z2ItRVk0UXFoNA?oc=5) — Google News – AI agents architecture  
-  A Runbook Is Not a Prompt: Designing Safer AI Agents for Infrastructure Operations HackerNoon  
+- ★★☆ [Agentic AI Needs An Operating Model, Not Another Stack Diagram - Forrester](https://news.google.com/rss/articles/CBMimgFBVV95cUxONUljNXlwSTRPeDc0UjkxNUhqTTBkTUpyX29XZFplcmNBdkhCVU40ME8tVXVvQXF3MXhSSUFqVi1tRnZsVFB1UlVDVkhmclRYWk41TzJIaFktZlQwUVRmSDhodVIxVXItbW1jT1dQbGNaRGNHaW81WkRWY3BrdTJRbE1YMHUxVXhDYkp6cGFqalhNTF90dU1WU2pB?oc=5) — Google News – AI agents architecture  
+  Agentic AI Needs An Operating Model, Not Another Stack Diagram Forrester  
   <sub>Agentic / AI architecture · score 16.5</sub>
-- ★★☆ [Can AI Agents Be Trusted in Chip Design? Verification, Data Quality and Control - IndexBox](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWGtJRW8wMXZva3QtdDVWSTBnLU55dGc4ekE1aUlTcnpxY3ZacExhY0lPcWotMzZmdG00WG92NU5zaDhLbkhNWFREbmQyU2dqRHZTdnduWjNQVlBSS1RvVXJKSWdyYnlWdmU1cXRDd0RRTV9UQm5EeUpDUDhlMjlsMFg5TTlyNS1MNktPNHpPdzZjRUlaMEdRZkVOM3I2MVpwVEV3bEZMZllzSUU?oc=5) — Google News – AI agents architecture  
-  Can AI Agents Be Trusted in Chip Design? Verification, Data Quality and Control IndexBox  
+- ★★☆ [StudioX AI Brings OWL Ontologies to Enterprise AI Agents - Cincinnati Enquirer](https://news.google.com/rss/articles/CBMisAFBVV95cUxQRWROS2JpS0Q1aUNBcW9FbE9TWnRnQXQxd0UzMkY1U2JwZzRrTXd2ZzlUby1jbnVYYzc1ZUl5alNVU3M3UXdQN0s3dXNNLWk1eXlfWGQteC1ObWtBdVNwT00xcWNvbnVHM2k5V2poQkQwcGhnZFJ4Y2x4cGo3bnE4a3RmQWE2Z0c5SC1nNF93dTUtRnhsZk0yYXpreVZqRlJtTktnS3BqQXpvT3RHUzU5Qw?oc=5) — Google News – AI agents architecture  
+  StudioX AI Brings OWL Ontologies to Enterprise AI Agents Cincinnati Enquirer  
   <sub>Agentic / AI architecture · score 16.5</sub>
-- ★★☆ [NVIDIA joins the Intelligent Agent Security Operations Alliance to promote standardization of AI security operations architecture. - 富途牛牛](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQjVCa3dDWElmeFdLRklScVpjVUFpTTlXbnlGWDlqS3duRm1CMVB2bi0tbGlKZWdPeEY3ZERlaWk5Mm9jOTcxdm5sMGd4bkRnSHAtQVZ4d3ducmdialR5a2hxZFVVOGcwLXRUUi1jVXo3X2h6cnBObzQ5dzFGc3lnei1NcjZ4WXVnQ3JXQnZxN3lwMmVPR0h4ODZ1MzBpLTRhMVFHMlhvU1lHbnI4bWhrY1kteW9pOWlV?oc=5) — Google News – AI agents architecture  
-  NVIDIA joins the Intelligent Agent Security Operations Alliance to promote standardization of AI security operations architecture. 富途牛牛  
-  <sub>Agentic / AI architecture, Tools for architects · score 14.5</sub>
-- ★★☆ [Nvidia rival Majestic Labs reports $600m orders for AI server - Globes - Israel Business News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNV9OUnFNRnhfalhaLVZNT05UVUdDbHVpNXBGLXBVUXhXeEQyVVFuc2xVcnF1YVdvUnFEQkpxMU16UDZXSWNyNG5OOF9rT0FGWHVVUmMzTTZyQk9XN2RkcGlLV0trenBHTjVZZHpucWl2WmlVZzZCY2M2TENjNE5nb0k0bUIzNFZXb0huRWpXc09EMUlPYXJ3dUJ6RWx2Z1lMS0RTNW15NmRIZw?oc=5) — Google News – AI agents architecture  
-  Nvidia rival Majestic Labs reports $600m orders for AI server Globes - Israel Business News  
-  <sub>Agentic / AI architecture, Tools for architects · score 14.5</sub>
-- ★★☆ [Novarc Partners with Valstad to Bring Physical AI to Shipbuilding - Techcouver.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ1ZvdGpsY195TTVCdWJSRDFaTDA5VVlmVy1wRWtUYm1CellZblV5RnVhdUdLWXZhZXNOc0V5SjlYNlJuVlg4NXFpUUJaX3EwVENEWDd5SV81MTdYX2Y1dDl4bGNraURyc1o1R2dONmJMcHIwT1I2VFgtbWwzUEp2STJOUERmYTBQdEtaazZ2Q1pPZ0NtU1h1Y2xEMEtCUE5Wbnc?oc=5) — Google News – robotic construction  
-  Novarc Partners with Valstad to Bring Physical AI to Shipbuilding Techcouver.com  
-  <sub>Agentic / AI architecture, Digital fabrication & robotics · score 14.5</sub>
-- ★★☆ [Shipbuilders Turn to AI Welding as Defense Production Ramps Up - The Defense Post](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdWRCNWxwNXRtdkc1azFpdE1fZWNSY0pkaDNBNEZubEZfRFg5a2FhTkZnaGU1UUUwdHFNUGxaYk0wUHk0NGw2YThuQUdwTko0R0RRNElBLXJTYk12c01HZC1NNTJLNmg1V2Q3a0xpRGN5QnNzY3V2UUt1bVFVaHRKT3A1X1NqekFp0gGIAUFVX3lxTFB1ZEI1bHA1dG12RzVrMWl0TV9lY1JjSmRoM0E0Rm5sRl9EWDlrYWFORmdoZTVRRTB0cU1QbFpiTTBQeTQ0bDZhOG5BR3BOSjRHRFE0SUEtclNiTXZzTUdkLU01Mks2aDVXZDdrTGlEY3lCc3NjdXZRS3VtUVVodEpPcDVfU2p6QWk?oc=5) — Google News – robotic construction  
-  Shipbuilders Turn to AI Welding as Defense Production Ramps Up The Defense Post  
-  <sub>Agentic / AI architecture, Digital fabrication & robotics · score 14.5</sub>
-- ★★☆ [Is High-Bandwidth Flash Cost-Effective? A Cross-Layer Analysis of When and Where It Pays Off in LLM Serving](https://arxiv.org/abs/2612.03685v1) — arXiv – architecture & fabrication  
-  As model sizes and context lengths grow, high-bandwidth flash (HBF) offers a promising solution to the capacity demands of large language model (LLM) serving. Compared with HBM, HBF offers comparable bandwidth at a lower  
-  <sub>Agentic / AI architecture, New research · score 12.0</sub>
+- ★★☆ [Arkion Identity Systems Takes AI Agent Identity Governance to Gartner IAM Summit 2026 in Las Vegas + Video - Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFAyd0NYSDZoY0tRNE9jaldBb0xCNnNJRGRzOUJ5TDg5RG9yb29LM3pfNjBEeXdzQVNwbUxv?oc=5) — Google News – AI agents architecture  
+  Arkion Identity Systems Takes AI Agent Identity Governance to Gartner IAM Summit 2026 in Las Vegas + Video Howl.Link  
+  <sub>Agentic / AI architecture · score 16.5</sub>
+- ★☆☆ [How AI Rules Will Change Real Estate Photos - Fstoppers](https://news.google.com/rss/articles/CBMitwFBVV95cUxPNzNLWmYybXRjV2pTQU9FeHNlelVvT0tvRnFYczRScWp4eS1lQ0lza3B3YmtUbXdsY19uUFZmUzFieXdYbXlZUE52ZGFBUU1VYzItSGY5THRsRTc4NW9nUkhWbEFoVEhxR0FBdWoyMS0yVlg3WGlvTC05cWJLbHY3akNxTEY4ZUNMRmMwOGZRZWxZcDNPSFpLRHFBcjhnZXB2YlMxWVJyOXFNc3VHLXBKNm5uaGVSTGM?oc=5) — Google News – architecture jobs market  
+  How AI Rules Will Change Real Estate Photos Fstoppers  
+  <sub>Agentic / AI architecture, Hiring & careers · score 10.5</sub>
+- ★☆☆ [AI is turning employees into managers without the training - TechTarget](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcm9XOWxzc05HWElaMHQ4bVVKWWdyMkhzZ3lhdnQ2ZTB3ZlA5LVMwZ1FQRkxpWDJoLU1yRWktMUlPdFE3WmlWWDVURFQxejU3S0JsNEVfYmFsSmQzaGp2YU5ZMGJ4SEJIVGVYRmFELU1iVmdiYVA4aDdDTlFRNy1OaUpVYU1BNGtWRVVIZm9HRkdYZDA5bXE4alp3LWtQTTRaTW90dUNoRQ?oc=5) — Google News – architecture jobs market  
+  AI is turning employees into managers without the training TechTarget  
+  <sub>Agentic / AI architecture, Hiring & careers · score 10.5</sub>
+- ★☆☆ [Enterprise AI platform: architecture, layers and build vs buy - Netguru](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Uc0RwSWNrUm12NFp2eThLeGpIUnFiVFNad3hHX3F5bnJXb1Eza1BkMUFGMXR1X1VyRW1HQXpObV9IZGM3MzktQXZDbFUzaG1tclFXWmRyV2l5dTQyQWlDeg?oc=5) — Google News – AI agents architecture  
+  Enterprise AI platform: architecture, layers and build vs buy Netguru  
+  <sub>Agentic / AI architecture · score 10.5</sub>
+- ★☆☆ [Are You Prepared for AI That’s Better than You at Most Tasks? - Marketing AI Institute](https://news.google.com/rss/articles/CBMicEFVX3lxTE4yVzVPQjRaNTVMVDJtZ1Vucl9ESHBkWjB1MV95VS1udDRVZmRLTWhNcG8zNzZ6dkNZODhlaXZ2blE2bk5BbnlabGxqWjQ5RTNYM0YzeU5aYVlBU05PZmxtdktXU0V3M2dGZDJBNHE2aUvSAYABQVVfeXFMTVlxU2JzX3hhMHAyQnhiQ2laSllnSlFDc0s5MWxSdmxfT09UdDFqcXJveVctZ0pQcjQwTVVNWGdYSjNkYTMyd044OXhOcnd4cmtURm5uSWp2WU1KLWNyMWxxdllpQ2RxeGprRlg2UERCVmxSeWVzMmpJTWptbXVoVjc?oc=5) — Google News – AI agents architecture  
+  Are You Prepared for AI That’s Better than You at Most Tasks? Marketing AI Institute  
+  <sub>Agentic / AI architecture · score 10.5</sub>
+- ★☆☆ [Architecture first: Unblocking AI starts with securing sensitive data - Tech Brew](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VZldCYjl4RHUwWHRDb25OTS1lNmdJNnhuZDVHV2pTdC1uMDJjdGc3TWFodDVtdkNNUnVsdC1yT09WRE51SFlhd0U5VkctY0RRWHFGRFhhcVM5S2sxYklQUVo3U2pzbEpl?oc=5) — Google News – AI agents architecture  
+  Architecture first: Unblocking AI starts with securing sensitive data Tech Brew  
+  <sub>Agentic / AI architecture · score 10.5</sub>
+- ★☆☆ [Beyond the Chip: AI Compute Is Becoming a Strategic Supply Chain Resource - Logistics Viewpoints](https://news.google.com/rss/articles/CBMitwFBVV95cUxPaThaSjNPYUdlTWc4dzA5ODFkWUpXWFhoZ19jMGw4TE14bXY0Uk9RRUlvdmZOS2I4dUtQMEJfdENlUDhTVzQxdTQ0M3lVQVpsZ2FIUjNsVVRlQmt3WEFjUmgxNDNtYlNDUi11cEhVYkk4eV92Y2RGTzg2QUNLbzdRdWY3T2FtUG5uSlZkQnRndm5lSkJkU2RxQ0s5YkZ0ZGVLdkt6MTlZVlBIb0dUSzNTUjNZMm5oems?oc=5) — Google News – AI agents architecture  
+  Beyond the Chip: AI Compute Is Becoming a Strategic Supply Chain Resource Logistics Viewpoints  
+  <sub>Agentic / AI architecture · score 10.5</sub>
+- ★☆☆ [Data infrastructure for AI demands new databases, engines and context - TechTarget](https://news.google.com/rss/articles/CBMirAFBVV95cUxPTHJpS3NzUmNrUUlQX0FLM0RqLVhlUUROZUlwd2JNa1lzTjdfLTUwRWFEbnVTY05jN0tNTmxSaE1DTDNteUxNdzBKZzRxYldWci1SdkpRNjhmM1FEX0dMZTdkZmpteEYxUXU3M0JiYzU1dm9UNUVBa2xKcDhJcTlGQmZBR1F4TXExNjc4clp3N2kzb1hIMS00LWk5aWs1Zm1LVi1COW5kYVJIUjFz?oc=5) — Google News – AI agents architecture  
+  Data infrastructure for AI demands new databases, engines and context TechTarget  
+  <sub>Agentic / AI architecture · score 10.5</sub>
+- ★☆☆ [Mistral AI applies language model architecture to vehicle crash physics - The Decoder](https://news.google.com/rss/articles/CBMinAFBVV95cUxNT05UUlBLZWV3YW81Uk9GNWRPZWZ1VDBzLVRRU2dCcVZ2OTBUa3Y2M2o3R1hVT1ZWdENnWFNjaUtrSEJ0YTd4ZHRadm9SYlNWbkFzUjZVZzlNYXRHZkt3NGd3ZEJEdUlsZ1J2R3AwaklQeVUwM0otcGlKVUFzTFBmRlktQU1yTGh1b2wzbDdiek9lMFBuMS1xamw5RXI?oc=5) — Google News – AI agents architecture  
+  Mistral AI applies language model architecture to vehicle crash physics The Decoder  
+  <sub>Agentic / AI architecture · score 10.5</sub>
+
+## 🧮 Computational design
+
+- ★★☆ [Meta SARA Agent: Lenz Bayesian Optimization on GitHub - explainx.ai](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNWlLczExRXRFMUZKaG5KMzBmUURvY0t2QjRGSEZ2bEo4MXExaEpaWHJHRFZGSWhaSjdaMi1tQTBZNmJnN0gyakFDaFUyMXhXdHZCbC1FeVZqQ0xNelBKY1J6WFVUMng4ZF9DNWQyaUpoaTN2WUhDSXhnWXM5M2lQVFN0N2ZkN1pYZzFfblpjeU9yekQyQ3NCZnNrRndfaGM?oc=5) — Google News – AI agents architecture  
+  Meta SARA Agent: Lenz Bayesian Optimization on GitHub explainx.ai  
+  <sub>Computational design, Agentic / AI architecture · score 14.5</sub>
 
 ## 🌱 Sustainability & low carbon
 
-- ★★☆ [Green, Low-Carbon, Circular: How Sustainability Language Shapes Architectural Imagination](https://www.archdaily.com/1189529/green-low-carbon-circular-how-sustainability-language-shapes-architectural-imagination) — ArchDaily  
-  For decades, environmental campaigns have shaped public awareness of sustainability, influencing how individuals and communities understand their relationship with the environment and their responsibility in its stewards  
-  <sub>Sustainability & low carbon · score 18</sub>
-- ★★☆ [News | Hines sells Atlanta mass timber building that opened shortly before pandemic - CoStar](https://news.google.com/rss/articles/CBMiugFBVV95cUxOLWZaZVAweXkzV3gwNmczM2Z3NG5lT3V0Wm1vWEdLUy14cnl1b3ZPT1BMSV9jb1A0RHR3NHJXVWlPY0Z0bmdzeEhMdE1JYjc0bUpEUno4dm9rNHV1ZW1UbUdsRDRTMW1vX0dvVEt3VFR6NHliTGhNdFBDNTdqV0J3Uzl3bkMzWjA4RnJpQlRwaEd0WWl3MFlTRlJZNlFqUlhYZ01QVlZkNmZrS0x0bXRfbXhwSzJsTTZDRFE?oc=5) — Google News – mass timber & low carbon  
-  News | Hines sells Atlanta mass timber building that opened shortly before pandemic CoStar  
-  <sub>Sustainability & low carbon · score 16.5</sub>
-- ★★☆ [Pickering heritage centre receives sustainability award for zero-carbon design - Ontario Construction News](https://news.google.com/rss/articles/CBMitAFBVV95cUxPSGVrSTAwdmkteHRlZkpLLTN5dGpwRHRGLVhJbFBKMUF5cnY2eHBUN0gtTHNuQTFhX3FXeHpUelZtLTU2WERLUWRDRTFuQ0lTQV9MczNydmhiQ2h3bmxlNTlPNldOUDY4Nlk0YWRqdkZUVHBJVXVjWFZvRXVLTUVCdXNrWVRIZFRQN28wOUdZVW9zVjdfVTFsWGR2VEx0Y19QeXhyOHhwX3JJaTA2YXh5MkFBUXE?oc=5) — Google News – mass timber & low carbon  
-  Pickering heritage centre receives sustainability award for zero-carbon design Ontario Construction News  
-  <sub>Sustainability & low carbon, Retrofit & adaptive reuse, Global trends · score 16.5</sub>
-- ★★☆ [New York breaks ground on US$90 million mass timber recreation centre in the Bronx - Fordaq](https://news.google.com/rss/articles/CBMic0FVX3lxTE9xeHh5SDBpeExkY2Rzc3VvX0hlV3RQbWNRSlZIXzNob05sU1dTLThoRkp4b0U4Z3lwMGN4dm5LN0syQmppZnYybnBKck5ibHpfYzMxcUt1OHV2TGtYUU5UcHQ0TmxmZTYxVUd6YW42NWIwTEE?oc=5) — Google News – mass timber & low carbon  
-  New York breaks ground on US$90 million mass timber recreation centre in the Bronx Fordaq  
-  <sub>Sustainability & low carbon · score 16.5</sub>
-- ★★☆ [Lignacite launches low carbon recycled blocks - Construction Index](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMV9FWFlaR1hFYjNmc2xMd0otWXVUUlROZnR1WXhxd0V3RFFsOEx0T2RyMnQ3TEdfRHYwNDlTZkZOaWNuSXM4VTJObHNGYzZheHk5RXJoa2JILWd0SHpaeUItVHl0WkZsS19TdHc4MmROaEl5dVUwWVJvMGNsSHpYQi12Mm9GRTFxSDVoWl9UNlh0cElsTTRKNGln0gGiAUFVX3lxTE9PazJLYnJkXzBualo5Nzhkc0pMSUtGczhQSnRhRmQwOHNnaTlaeUpDN05Ld2N3bG9GVFZfaEpIWndYWGhSUmNYc1ZfVkF6alhodkJkUkNfdDBJUV9ldlp5OVUyVVFvdlhIUEdydGRqbnA5YkdGdHdiTWlzUDZhSi1GbjlVV1gzc3NiLXlUeDEzU2Q4WWZKOVRxT0E1eG5XU1JpUQ?oc=5) — Google News – mass timber & low carbon  
-  Lignacite launches low carbon recycled blocks Construction Index  
-  <sub>Sustainability & low carbon, Global trends · score 12.5</sub>
+- ★★☆ [Building Canada strong or wrong? Net-zero agenda launched as Bill 39 proceeds - The Environment Journal](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNd0c1aHZ1RGNvbG1zdWVOTXVORlZpSWZzb1RnT2NiRVhrVnpXenl0WldxenRnM1RFbEN4V1p3anFVQ1lBbHdJUEhudEwxNWNfR1FaRjZ0NE9pbEhZaTVrd2k2OVhTMlpSN01IUWMtZXpoRHcyZ2JuQlhOZl8yMF9vSjVLV2p2S0NnSWJ3RGF5RTdsYm9VYmhtc0F2aGtZYmRXVUUtMEd1MWF1aDg?oc=5) — Google News – climate resilient architecture  
+  Building Canada strong or wrong? Net-zero agenda launched as Bill 39 proceeds The Environment Journal  
+  <sub>Sustainability & low carbon, New research, Climate resilience · score 13.0</sub>
+- ★★☆ [The Importance of Materials Innovation for Sustainable Construction](https://www.archdaily.com/1189756/the-importance-of-materials-innovation-for-sustainable-construction) — ArchDaily  
+  At the 2025 Venice Architecture Biennale, Alejandro Aravena and his team at ELEMENTAL presented the Basic Services Unit , a full-scale housing prototype that gave Holcim researchers an opportunity to explore how their bi  
+  <sub>Sustainability & low carbon, New research, Global trends · score 12.0</sub>
 
 ## 🌊 Climate resilience
 
-- ★★☆ [AI for a Drought-Prone Region: Building Climate Resilience Before the Next Shock - Herald.co.zw](https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2ZKSV9wUnNZbmJFSWZITldlYWMxd0FhOHhEbmlRVDF4R0JSeDVKZml5VE9UaE1Kdy0xUFRpb3YyOFZHNHA1NUV4WUVpdk9EM3dmQ2FWU2ZGTGtobjFFWFR4cWdIcEVNeEdLV01Ec0FpR3cyN1RSYW9XZldUbTBWUTZEUW1POEVDSTd6MzNLaFNsekI0cmFZaDV2QUhpQmRqbTFNMGRHdWpuNkFQSE1ISw?oc=5) — Google News – climate resilient architecture  
-  AI for a Drought-Prone Region: Building Climate Resilience Before the Next Shock Herald.co.zw  
-  <sub>Climate resilience, Agentic / AI architecture · score 17.0</sub>
-- ★★☆ [CFAs: Sanofi Foundation Climate-Health Resilience for Youth Challenge - fundsforNGOs - Grants and Resources for Sustainability](https://news.google.com/rss/articles/CBMitgFBVV95cUxOTTg4SExORGpuTmxod09qamxUakpSU3N0TmxxYkh2NjZJNWNIZjFNZ1FxYmZnVUxYclZILW9iWXQ2UkpaVnh2c0hIMWpxa2hYM3FiOVhVckZwck0za1E5b0tkcnNXTzFZaTZXUUJPbzZmb2xoSGtRcnl1S2JmQlhjYlA2WjRJaTk2LW1WR1Qxa3FySzV6SlFJRVc2enFyeFpPTmNLZXBmd2hpeFNSUHBHMHZ3U2ctUdIBtgFBVV95cUxOTTg4SExORGpuTmxod09qamxUakpSU3N0TmxxYkh2NjZJNWNIZjFNZ1FxYmZnVUxYclZILW9iWXQ2UkpaVnh2c0hIMWpxa2hYM3FiOVhVckZwck0za1E5b0tkcnNXTzFZaTZXUUJPbzZmb2xoSGtRcnl1S2JmQlhjYlA2WjRJaTk2LW1WR1Qxa3FySzV6SlFJRVc2enFyeFpPTmNLZXBmd2hpeFNSUHBHMHZ3U2ctUQ?oc=5) — Google News – climate resilient architecture  
-  CFAs: Sanofi Foundation Climate-Health Resilience for Youth Challenge fundsforNGOs - Grants and Resources for Sustainability  
+- ★★☆ [Resilience trumps growth at COP31 as sustainability becomes an ‘economic imperative’: DIALOG partner - constructconnect.com](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYkI5WUdKZjBvZWZhdUNsNkNnZlRqMnhxbi1ETndFZkY3NVFsZzNMYXBuWVY0aERQLWZXNkpoaTN1UGR6NFpNQlNnNmlLRFdJVk42dWtCUHpvSlBTRURLQ1dwbm96U2JBaVU5Q3MyanR2bk85eWx4QlI1LWZsM2w3TXYtMUhwNmlpSDQ5QTMwdUE3aE54bm9BVmlMRm5VQXg1d3hQZVd0anJwbTBuU21odzRURmQwYTY1aVUzaTBZZ0J4aE9hUDBNRU1CRG5ORnVlNHdsVTNEbjQ5enhobHhFeFkwc3MxYnljY2ZwVG9aNU0?oc=5) — Google News – climate resilient architecture  
+  Resilience trumps growth at COP31 as sustainability becomes an ‘economic imperative’: DIALOG partner constructconnect.com  
   <sub>Climate resilience, Sustainability & low carbon · score 13.0</sub>
+- ★★☆ [COP31 delivered 'tangible progress' on disaster risk reduction, climate adaptation: UN official - US Muslims](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQnNWbFhuTzBWSjRjQVF6ekVlRE9SY0NPV2VOWHg5SWpYcUxXV0pod3N5VWNVZlZob0ZvQVlUMUtOZXFvWkVaQXJacXg0NFZtRVY2MlloU19xWi1JdUxmS0dUTTZNYXN0cWltN0cyWWE1dlJzQnE5QTlDbWUtaVg5ZGtqbjJJcTZzeWJONHhhMVZzWEhZQlJQenVDaERHSEdYTXFUZGwyS3BJUdIBugFBVV95cUxOS1hLVmg3bXZCNDVyaXlNV1diU1BZcXgtdXhfXzdYZDI2eHE5Vk9rbXJURmI3bU1qbW4tLTQ4SmtZYjlvak4tNnR5bHVxdE81YUI5R3hTZTYyZVp0MmJtZ3d3cG5YVEk4eWtYbVhfYkRSUk9XWHRwRUlUU1FqZDdna1NRaGJnaktxMVpDTkNIMjYxclpkV2lIMERkLUlVZDRrczJmWVdQYnl6OG9oazhsalhqZDltZC00RHc?oc=5) — Google News – climate resilient architecture  
+  COP31 delivered 'tangible progress' on disaster risk reduction, climate adaptation: UN official US Muslims  
+  <sub>Climate resilience · score 12</sub>
+- ★☆☆ [Rising temperatures, climate adaptation and AC deployment - Enerdata](https://news.google.com/rss/articles/CBMimwFBVV95cUxQcjVDbjBtNlMya0VDUFdvTWVKQlZRVmo0VjF2aWQ0cWhTWjk2Slpsc3VKRXhkXzVacFBXVGJZY3VXUDhyamt6bUdyejhMbGZ1bUlFWGRaNl9lSHEzNjY1X0RJTXZ3YkViZ3BUeHBXYUw1bnZsbVY2aWhIcVczU0lJOEhnMWo1NzJzLWtxY1NZeUlIWVFBMURRbTRGZw?oc=5) — Google News – climate resilient architecture  
+  Rising temperatures, climate adaptation and AC deployment Enerdata  
+  <sub>Climate resilience · score 11.0</sub>
 
 ## 🏚️ Retrofit & adaptive reuse
 
-- ★★☆ [8 adaptive reuse projects that made London a better place this year - The Spaces](https://news.google.com/rss/articles/CBMiVEFVX3lxTE51S1hNbFNIR1FzeW5HMTZweGpwX2l1YmFYTkNpbk5TamFqVE1kOFpXUzlaZXdKX3p6VHg3MTczczVMVVZ4Z1NBRTVsMk1hTE43TFE5Vw?oc=5) — Google News – adaptive reuse retrofit  
-  8 adaptive reuse projects that made London a better place this year The Spaces  
+- ★★☆ [Adaptive Reuse Enters a More Selective Era - CBIZ](https://news.google.com/rss/articles/CBMihwFBVV95cUxNamFtZkMzakxxVzBZQzBtV0NSTEpoWEJIWmFCejl6UUgwZTdKYUJpRGtwQlppMzkyX1JpaEMwRzFNdnBiNW9fM1VNVTd3OWV4QmZULUREOVpFUmtJVm5GUmkxMzRGVGdfZklaWS1oYnNQQTdKSS1MVHVCSm0wX3RKbXA2SHoxRTg?oc=5) — Google News – adaptive reuse retrofit  
+  Adaptive Reuse Enters a More Selective Era CBIZ  
   <sub>Retrofit & adaptive reuse, Sustainability & low carbon · score 13.0</sub>
-- ★★☆ [Built for Another Body: Adaptive Reuse of Equestrian Spaces - ArchDaily](https://news.google.com/rss/articles/CBMilwFBVV95cUxQYmU2aVlhX3NpemJFQzlodWJUd2pSMW9BX1hKdmZlZFR3YjdFam1sblpYU2V2azAzbXhGOEJmcHd1VnBVN3NCcFBHRTdRejB6Z1dqU3FKQXpfbGlIcnhnNTE0SVJrZGV3QWI0QVhKN3hFcXhyck5BSzhWNUhCQ3laaTltb2JnV0h4V2JGMXpVdjhRUGlyLWE0?oc=5) — Google News – adaptive reuse retrofit  
-  Built for Another Body: Adaptive Reuse of Equestrian Spaces ArchDaily  
+- ★★☆ [PNB : Can adaptive reuse become Pasay’s next growth story - www.marketscreener.com](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdV84djgzdlBmZ2w0ZElqTXk1UGdVc2l5OEp4WDJzazJWTE01djB5UFZqcDM0OExTQlFocjkzM2FDNlpaMERFQmNpTnNNWF9PRXRDc1VELXhDUFVhS0RmenRrMDFReWRvZ0I2X3pPT0x3bFhqUkVpOVpKZXRuOF8wSVRuSDZ4SW45enJxaHFIVWZzS0NfbVRKNXpoUUhjeXE0RTFkOGQ1OGxyUE5DOWc?oc=5) — Google News – adaptive reuse retrofit  
+  PNB : Can adaptive reuse become Pasay’s next growth story www.marketscreener.com  
   <sub>Retrofit & adaptive reuse, Sustainability & low carbon · score 13.0</sub>
-- ★★☆ [RISD’s MDes Programs in Adaptive Reuse and Exhibition and Narrative Environments: Repurposing and Altering Existing Structures - Archinect](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZGVIQ0NmSzZqS1EwQnBQbU5xRzhDczd4VGdQVnIzV0dabHlYUkdhR0dfa2dUN0lVaUpBMjF2MFB3SkNpTk9iMnJnS2w0TVRUQ3JGMUMxaFoyWU0xcmM3QjhFYW5FRlp0YlE0ZWV1RHZkenZtYy1fRHpkeXFEM21sS1k4b1FJTjRqLXJ6a0VvTjl3aEpVd2FmWmwyRkJUN2d4dVRxOVBNWWxsVUZhd2FsZVhHTFZnMmJZT0ZUODZYbWVMZUhmVWhVUXdxcktQTEtTMkZrNlllQUVTdVBod2o4M2N4M1huNUVZdVg4X0FGSUxWd3ZHVUdLQmxtdVd5TDA?oc=5) — Google News – adaptive reuse retrofit  
-  RISD’s MDes Programs in Adaptive Reuse and Exhibition and Narrative Environments: Repurposing and Altering Existing Structures Archinect  
-  <sub>Retrofit & adaptive reuse, Sustainability & low carbon · score 13.0</sub>
-- ★★☆ [Gallery of Built for Another Body: Adaptive Reuse of Equestrian Spaces - 1 - ArchDaily](https://news.google.com/rss/articles/CBMijwJBVV95cUxNY2xzcWwwa04zSzhtV090NkVXVjRCWXlFeXZuTEM5Q3c2T2ZxN0FMMHJmM09ZelFtVHllN2k4UkQ4bkZGVWdXV2VFLXNTazROWlBqVTd2SEhRa2lZbVRLekYwanV3Y0RnVEJpMjNRR1djUHBWdFktZmxkTDdDM3ZUd1B3TW56SzltaTh3Rl8weU43UGo2bGVYSWwyV0FWeGNheHhZRzNWRUM0UFF1X1A4UXRodzNNOUFLenV3QUhjVTQyOEphV1Q5enNMcWVUbUFCUVJxZzBveTR4dU1abk9mVm5STjFRV2hKcW9pRnE5dE5nZnRZWDNySEtsbDdhUHZkclpIaTh6SDNBTUlHcWVZ?oc=5) — Google News – adaptive reuse retrofit  
-  Gallery of Built for Another Body: Adaptive Reuse of Equestrian Spaces - 1 ArchDaily  
-  <sub>Retrofit & adaptive reuse, Sustainability & low carbon · score 13.0</sub>
-- ★★☆ [GM Development Underway on Major Adaptive Reuse Project in Denver - Connect CRE](https://news.google.com/rss/articles/CBMiowFBVV95cUxQd1RWR0doc2pjZHJrTjRUR1duWExuOWU3SFI0VVk0ZmdxNU9iMlpsNXRVSTRuY0hxVDBwYTZlU0tTUU0ySHgzVXVvUWhvNFotaU1keWFjQzJDMmszLTlqakdJN2ZHYzMwZVNMNHlPYW5nQjBTalplMmRuM1RPTmxadGRjMUp3UWN5VHBzd2JBWHRDMXJaVTQ5M1RIc1NqcG1IUE9J?oc=5) — Google News – adaptive reuse retrofit  
-  GM Development Underway on Major Adaptive Reuse Project in Denver Connect CRE  
-  <sub>Retrofit & adaptive reuse, Sustainability & low carbon · score 13.0</sub>
-- ★★☆ [Gallery of Built for Another Body: Adaptive Reuse of Equestrian Spaces - 2 - ArchDaily](https://news.google.com/rss/articles/CBMijwJBVV95cUxONEQ3elR2cVRNWE5CdTI4cFFLbndHcFhNTnU0amxfRnV2LUZfbWZ3LVF6Z1dHNkVlM0JnbFBYTUpwbm1DWmc0b2tJdGQxVXFwcmNFLXBBTDVSbWdRX2dCdTV6WFZkVWxqaG9tQzg5bkFGamNiR0ZZTUd5LWpianNpS0VfT1R1VkJUdlRadFhjVXhoTEg0c0w0NEtZRlM1R0hZc2tHeHN3MlozX2RxQ3ozOGpzZkpXX0RVSEIwTWFRYTVhUU5rY19FMmpJblp5R2dkRlUyN29Kb2R6cWpwZXhvWjFUbnV3c0thUkZSb2hJT1pXcElhakNMaFRJTUxrV2x1V2U0UTZPbU8wLXFyclJr?oc=5) — Google News – adaptive reuse retrofit  
-  Gallery of Built for Another Body: Adaptive Reuse of Equestrian Spaces - 2 ArchDaily  
-  <sub>Retrofit & adaptive reuse, Sustainability & low carbon · score 13.0</sub>
-- ★★☆ [Gallery of Built for Another Body: Adaptive Reuse of Equestrian Spaces - 3 - ArchDaily](https://news.google.com/rss/articles/CBMijwJBVV95cUxOWFpqSmVMaGkwZndvVDM3NlF6VWFIcU1fTDRKOVBZbEF6Z3ZiTVF5MUFsdkxkblRwNVpLRnNnaTFfQi1pNUpwWTEza3Y4RlVhU0dOVnVVblRUVVBIT1RFNUJrTWdCNWNQY09Yc0dZVnJwbE45bVpBa2hjM2UxNTJJR094MEZ0ZUdaM01BMlhPeDZQTENBOUEtYlZscVc1ZEZ6ZG1UcWw1Qk9qSmxCTmZnaDFkT2ZCWEFCa1dZenlHRVh5SXUzVXR0Qy11VHJscmRUUV8ybWdZRGFwQVVsUy1uQnFNNEZvblotMmZwZGxpOThkVlNrcU50RkZVQlRpX1JxT001UmZUTV9JUzJTRGJV?oc=5) — Google News – adaptive reuse retrofit  
-  Gallery of Built for Another Body: Adaptive Reuse of Equestrian Spaces - 3 ArchDaily  
+- ★★☆ [Pennrose, Project Partners Launch Adaptive Reuse of Historic New Haven School Building - Connect CRE](https://news.google.com/rss/articles/CBMivgFBVV95cUxPRzc1R3paZ01TMHlTRkJlRl9RZHZnMXU4YXZGVWtSQ2dmSlpTTWNGNXBuSVQ4OGlycTM5Ni1Sc25WdHZnamFZdHVpeUQ4cDFvMkxmVmx4QXkzX2JVNUdNQzN0SUFrTmx5QXgyeGphSm1UYXh2VDlMbnZ0R1RHQ2dZWHRjWUQzNTNXa0s5aEhiVmkybFpjZVRtc1JnRG82MUdUNGJqLW1SR0s3RGl1QktJRElCd3N1OS1LSGRwWm9B?oc=5) — Google News – adaptive reuse retrofit  
+  Pennrose, Project Partners Launch Adaptive Reuse of Historic New Haven School Building Connect CRE  
   <sub>Retrofit & adaptive reuse, Sustainability & low carbon · score 13.0</sub>
 
 ## 📈 Topic trend (items in last 7 days)
 
 | Topic | Count |
 |---|---|
-| Computational design | 19 → (prev 17) |
-| Agentic / AI architecture | 214 ↑ (prev 114) |
-| Digital fabrication & robotics | 28 ↑ (prev 19) |
-| Sustainability & low carbon | 97 → (prev 83) |
-| Ecology & landscape | 28 ↑ (prev 22) |
-| Climate resilience | 115 ↑ (prev 74) |
-| Retrofit & adaptive reuse | 81 → (prev 67) |
-| New research | 83 → (prev 74) |
-| Tools for architects | 54 ↑ (prev 17) |
-| Hiring & careers | 88 → (prev 100) |
-| Global trends | 57 ↓ (prev 74) |
+| Computational design | 15 ↓ (prev 22) |
+| Agentic / AI architecture | 209 ↑ (prev 134) |
+| Digital fabrication & robotics | 26 ↑ (prev 19) |
+| Sustainability & low carbon | 104 ↑ (prev 77) |
+| Ecology & landscape | 30 → (prev 24) |
+| Climate resilience | 123 ↑ (prev 81) |
+| Retrofit & adaptive reuse | 82 ↑ (prev 60) |
+| New research | 82 → (prev 77) |
+| Tools for architects | 51 ↑ (prev 22) |
+| Hiring & careers | 102 → (prev 90) |
+| Global trends | 56 ↓ (prev 73) |
 
 <details><summary>Feed errors (6)</summary>
 
 - The Architect's Newspaper: HTTPError: HTTP Error 403: Forbidden
-- ArchitectureAU: ParseError: not well-formed (invalid token): line 56, column 46
+- Archinect News: ParseError: junk after document element: line 693, column 0
 - Dezeen Sustainability: HTTPError: HTTP Error 404: Not Found
+- ArchitectureAU: ParseError: not well-formed (invalid token): line 56, column 46
 - Dezeen Jobs: HTTPError: HTTP Error 403: Forbidden
-- Archinect News: ParseError: junk after document element: line 699, column 0
 - Parametric Architecture: ParseError: duplicate attribute: line 8, column 45
 
 </details>
