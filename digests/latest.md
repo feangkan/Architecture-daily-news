@@ -1,141 +1,144 @@
-# Architecture Daily — Monday 21 December 2026
+# Architecture Daily — Tuesday 22 December 2026
 
-**Headline:** OpenAI Researchers Struggle to Track Decisions Made by Codex as AI Takes on More Research Work - Tekedia
+**Headline:** Crossover experiment of sustainable radon mitigation for a school in Utah: radon concentrations and sustainability
 
-_30 new relevant items from 754 fetched · ranked for: computational · agentic · fabrication · sustainability · ecology · resilience · retrofit · research · tools · jobs · keyword-ranked_
+_30 new relevant items from 764 fetched · ranked for: computational · agentic · fabrication · sustainability · ecology · resilience · retrofit · research · tools · jobs · keyword-ranked_
 
 ## ⭐ Top 5 today
 
-1. ★★☆ **[OpenAI Researchers Struggle to Track Decisions Made by Codex as AI Takes on More Research Work - Tekedia](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX0FkUkJDamtOOXpock9ZSlRmRmtnUDZKVm5DNHRFc3JvTDV0aWRjOEd4ZldZM1pscUh6MVpucDdmUzlGVUpXeUlmQVAxNzB1UVV4NFp1UGk5NzJ2bFltNi1sU0hrSHlkdlJESnJMbE1IQTJtd2dXLVVuYkpPVFVrUDlMMlVuQnVzWHBXcVNHeXBlME1QeFI0N3pIaW8zWFdiV2dFdkN6Wi1tUDFTN2ZWeUJQUXhvdjllMUsw?oc=5)** — Google News – AI agents architecture
-2. ★★☆ **[Toronto housing project introduces new mass timber approach - Construction Canada](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSi1lNThVVVU4bWdsOW5qb0VUSVUxdUxKWHZZRlNlbWE0RjhEM1VHR2JGN1NHX3hUOEszbk9mWF9oLTBTWW5mMlktQjk0MlFmSTRDdXg4S1RPV0pRM0J1OVBNV2F5cDJmXzV1S0tJQnFubmpKZGNlZFdrT2RYM1lETnlsR3R1UEpMTDZ1SkxwX2FvZlVhWU5pUDEyNA?oc=5)** — Google News – mass timber & low carbon
-3. ★★☆ **[Agentic Data Engineering: How AI Agents Build, Govern and Repair Pipelines - Snowflake](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuejQ3Nk5BYVlja1U2VlJ1ZzJWV2NLU0FpOGFQTTVfdWFwU2RRTEYzSkFKdHBsbkUtcVIzZGF5blk2SjhWeVJQNGprZ0VzSm5vS3VmSEtKbnc5NUQ0Z2Fua3oxSVA?oc=5)** — Google News – AI agents architecture
-4. ★★☆ **[Why AI Agent Tool Sprawl Fails When Distributed Webhook State Machines Break + Video - Undercode Testing - Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1RalRXZWRRQkIyX2ZoRkpuUDBXYnM2N3VoYmx1R3dkN1djUTFKeTNvODhNTEVvelVpbHo0?oc=5)** — Google News – AI agents architecture
-5. ★★☆ **[Geometry-guided lie-group transformer for articulated mining-shovel bucket pose estimation](https://www.sciencedirect.com/science/article/pii/S0926580526006825?dgcid=rss_sd_all)** — Automation in Construction (journal)
+1. ★★☆ **[Crossover experiment of sustainable radon mitigation for a school in Utah: radon concentrations and sustainability](https://www.sciencedirect.com/science/article/pii/S0360132326015362?dgcid=rss_sd_all)** — Building and Environment (journal)
+2. ★★☆ **[Palantir stock gains as CEO Karp signals AI growth without hiring - Invezz](https://news.google.com/rss/articles/CBMipwFBVV95cUxNRmhmc3RIdVdlWVAyS0IzbWtQdVBNaEtQUmsyRUNLM2VhQUNSc0lmOXVrMHhqS2RhY3NmMkR0NlF3eUlqVmtXNkFqUUI1RjhjTTZ1SnA0a1V5a3BLcmN2TjhHMktFelk1UHBQQk5IVzkyNjdIdkpUUmsteGpTbndqX3ZaTm1vTWVHU204MDRzWlExajIwSWdvTFJiR21kdEFoZkdvYVotbw?oc=5)** — Google News – architect hiring Australia
+3. ★★☆ **[New Laravel package embassy gives AI agents a dedicated markdown view - TechGig](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWF9OYWJQT3UzSW5sSTFBWUZjQlFQN25sbFlPQlRrS2pWYmp1UEpqV05udUwyWFdSLTFxYWdZbE1aX3B4bnpQSkpOdFZQNEJQdGl3OVZTWlBLdElvMFBjMGdvbXFpRmptT3lVNTZ6clNkV1YtVGY5Und4dEdCX3FTLXRJbFJiQnI2cTRyUTJsZUtsQ1Fhb0sxSWpDczBQbE5lT0s2S29obnd5NXZJZktaay12cWpiTDY2VnNsQWpZekxwbkdmRlFlclpGcDRrZlZXdm9TVTRnS1MwMjQyYlp4LV9xcmJ3VG1EZE9fY3hpRS1mQdIBwgFBVV95cUxQYjhPeUJmLU1vTzFXYjRyRlEtSXJkTlpuRzdMNzFKVFZNdkN0Y0gwYTNfcHRuVkg2bjVuVEFFSV9JdE9iTDdad19pVmpneER3X1Z0QVVIWmlySFc1SmZpankxV2tDUGJ1Z2hUTXhGUWNrZGlyTk03UF81Ylp1SUlDUzdWZ0RQMmZDSUFyNDVEUDBmbWRKbE44Y1plekxVd1VPZGFmQ204cFY3Y21NLVlQTnhfcXJtYmR0eXNnQTRzUDdRdw?oc=5)** — Google News – architecture jobs market
+4. ★★☆ **[What’s New in Oracle AI Agent Memory 26.11: Scaling to Billions of Memories - Oracle Blogs](https://news.google.com/rss/articles/CBMirgFBVV95cUxOQjB4Z3RCZkEwa1M4c3ZZSDF0alBqdlU5RXd6T3JSOTJ1NFkwbnBnaERGQjZvZXhtanZNdFJGTVUxUi1YRUw1NlhKUmtPXzNfd2ZwT29NWG5uRkw1UVE0aEJ3d21QcWpZem1zM2NMeEhZRmtyc2tOZ3BUeGtnOXNXU3EtcnhBV3Z4bFI1SEl0cFgtRjdtbEpDX3NyZWloSnJ4Qmt2am1abDlLcGl4eFE?oc=5)** — Google News – AI agents architecture
+5. ★★☆ **[Closed-Loop AI Agents Orchestrate Validated Science for Oil and Gas Workflows - JPT Homepage](https://news.google.com/rss/articles/CBMingFBVV95cUxPRkNHSC15TmwwUUpKR0Y5TUNHcDBGNklwLXhwU0tKRW1aUUJMa2YzQkhFT09pblc1UDJvTFJZSXREQmRZQUpaY3BoT2xla2hiU0pxZVhjMVRTWFFsUGtaWkl6UWtsdFVaMldZcFJiRjdNOFp0Y3k3VlU3aWJ0MXFUektubHRyTjFjQ19RWnBMTnhmRUhaQ01BWm9kZF9aUQ?oc=5)** — Google News – AI agents architecture
 
 ## 💡 Suggestions
 
-- Read first: [OpenAI Researchers Struggle to Track Decisions Made by Codex as AI Takes on More Research Work - Tekedia](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX0FkUkJDamtOOXpock9ZSlRmRmtnUDZKVm5DNHRFc3JvTDV0aWRjOEd4ZldZM1pscUh6MVpucDdmUzlGVUpXeUlmQVAxNzB1UVV4NFp1UGk5NzJ2bFltNi1sU0hrSHlkdlJESnJMbE1IQTJtd2dXLVVuYkpPVFVrUDlMMlVuQnVzWHBXcVNHeXBlME1QeFI0N3pIaW8zWFdiV2dFdkN6Wi1tUDFTN2ZWeUJQUXhvdjllMUsw?oc=5) (Google News – AI agents architecture)
-- Read first: [Toronto housing project introduces new mass timber approach - Construction Canada](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSi1lNThVVVU4bWdsOW5qb0VUSVUxdUxKWHZZRlNlbWE0RjhEM1VHR2JGN1NHX3hUOEszbk9mWF9oLTBTWW5mMlktQjk0MlFmSTRDdXg4S1RPV0pRM0J1OVBNV2F5cDJmXzV1S0tJQnFubmpKZGNlZFdrT2RYM1lETnlsR3R1UEpMTDZ1SkxwX2FvZlVhWU5pUDEyNA?oc=5) (Google News – mass timber & low carbon)
-- Read first: [Agentic Data Engineering: How AI Agents Build, Govern and Repair Pipelines - Snowflake](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuejQ3Nk5BYVlja1U2VlJ1ZzJWV2NLU0FpOGFQTTVfdWFwU2RRTEYzSkFKdHBsbkUtcVIzZGF5blk2SjhWeVJQNGprZ0VzSm5vS3VmSEtKbnc5NUQ0Z2Fua3oxSVA?oc=5) (Google News – AI agents architecture)
-- Check the hiring section: 7 item(s) mention jobs or careers.
+- Read first: [Crossover experiment of sustainable radon mitigation for a school in Utah: radon concentrations and sustainability](https://www.sciencedirect.com/science/article/pii/S0360132326015362?dgcid=rss_sd_all) (Building and Environment (journal))
+- Read first: [Palantir stock gains as CEO Karp signals AI growth without hiring - Invezz](https://news.google.com/rss/articles/CBMipwFBVV95cUxNRmhmc3RIdVdlWVAyS0IzbWtQdVBNaEtQUmsyRUNLM2VhQUNSc0lmOXVrMHhqS2RhY3NmMkR0NlF3eUlqVmtXNkFqUUI1RjhjTTZ1SnA0a1V5a3BLcmN2TjhHMktFelk1UHBQQk5IVzkyNjdIdkpUUmsteGpTbndqX3ZaTm1vTWVHU204MDRzWlExajIwSWdvTFJiR21kdEFoZkdvYVotbw?oc=5) (Google News – architect hiring Australia)
+- Read first: [New Laravel package embassy gives AI agents a dedicated markdown view - TechGig](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWF9OYWJQT3UzSW5sSTFBWUZjQlFQN25sbFlPQlRrS2pWYmp1UEpqV05udUwyWFdSLTFxYWdZbE1aX3B4bnpQSkpOdFZQNEJQdGl3OVZTWlBLdElvMFBjMGdvbXFpRmptT3lVNTZ6clNkV1YtVGY5Und4dEdCX3FTLXRJbFJiQnI2cTRyUTJsZUtsQ1Fhb0sxSWpDczBQbE5lT0s2S29obnd5NXZJZktaay12cWpiTDY2VnNsQWpZekxwbkdmRlFlclpGcDRrZlZXdm9TVTRnS1MwMjQyYlp4LV9xcmJ3VG1EZE9fY3hpRS1mQdIBwgFBVV95cUxQYjhPeUJmLU1vTzFXYjRyRlEtSXJkTlpuRzdMNzFKVFZNdkN0Y0gwYTNfcHRuVkg2bjVuVEFFSV9JdE9iTDdad19pVmpneER3X1Z0QVVIWmlySFc1SmZpankxV2tDUGJ1Z2hUTXhGUWNrZGlyTk03UF81Ylp1SUlDUzdWZ0RQMmZDSUFyNDVEUDBmbWRKbE44Y1plekxVd1VPZGFmQ204cFY3Y21NLVlQTnhfcXJtYmR0eXNnQTRzUDdRdw?oc=5) (Google News – architecture jobs market)
+- Check the hiring section: 5 item(s) mention jobs or careers.
 
 ## 🧭 Evaluation
 
-- Busiest topics today: Agentic / AI architecture (14), Hiring & careers (7), New research (6)
+- Busiest topics today: Agentic / AI architecture (20), Sustainability & low carbon (6), Hiring & careers (5)
 - Ranking is keyword-based. Add an ANTHROPIC_API_KEY secret to get AI summaries and a critical evaluation.
 
 ## 💼 Hiring & careers
 
-- ★☆☆ [🏗️ Several Architecture & Engineering Roles in Louisville, KY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxPTC1ZN29OYks1azZ6eHJzVFlnVkJoSjJRSTlzMU9CU0t3dDFPcXFwNzVOZUs1Y0k3d1Ftd0ZyMVZoYmV0dV9MZ3BRQzRmRXJvV3lKend4Tm84YWNRbmVneXlQV2RzU2hKZXltVENwQVVKZ2VvUWI4ek5wWkxON3dKdlRlY2NKSUpIdm5MSFN5Q2VrU3pJQ0d4X3FrSzJrQjBqbkFaMk40enBkeFpSLWxCVmlqQm9CYURkdzRHYWttc0Qtdlhhb2JjalJ1bw?oc=5) — Google News – architecture jobs market  
-  🏗️ Several Architecture & Engineering Roles in Louisville, KY NewsBreak: Local News & Alerts  
-  <sub>Hiring & careers · score 7.5</sub>
-- ★☆☆ [88 Waterloo wins approval for 854 Macquarie Park apartments - Architecture & Design](https://news.google.com/rss/articles/CBMipAFBVV95cUxPdjh3SWk5N0k4M01wcXRXVmxNcWRBUzdoYm5veENySU1fNXVIcm16MmtIczU5TXVWT0FRVjI1cDA3eGtVY2lFZGlROGFWdEc1TEpzMWV5MnF2S05GQnBITVVPb2FXWUVpeUVZZG9rUEpkcDFmSFh0LXBvOGZvQ2tWbWJfX0o4b2s4MGg3cVJWdVJKRXc0dkNEYkZjYlBMNDJ1VU00OA?oc=5) — Google News – architecture jobs market  
-  88 Waterloo wins approval for 854 Macquarie Park apartments Architecture & Design  
-  <sub>Hiring & careers · score 7.5</sub>
-- ★☆☆ [From architecture and the art world to a year in the gardens at Aberglasney - The Pembrokeshire Herald](https://news.google.com/rss/articles/CBMitwFBVV95cUxQdmRjSXVfb0pHb0piLUgtQjNMZTJ6eVF6RTFYSUNKU1hUQUs5SF9ta2lmdXdZNVFGVUI1WFdzZUZad1hEUWRucG4zMXdJZnc5NTNNb0tuRkdfZXdZVDBWcVVMbi1Vb3hsMnJPenRVbmxYdXRaX3NiQlRZOVVDb3F3REdNU3hraGJ4bFl2UU1TRUlLWXgtdWRMdUpUOHNHYzVBZzNvOXZmSlZYQzhJMlVPSVNWekhUYkE?oc=5) — Google News – architecture jobs market  
-  From architecture and the art world to a year in the gardens at Aberglasney The Pembrokeshire Herald  
-  <sub>Hiring & careers · score 7.5</sub>
-- ★☆☆ [The Key to AGI: Multiple Narrow Specialist Models Around a Central Coordinator - alphaXiv](https://news.google.com/rss/articles/CBMiggFBVV95cUxOX01ITHhzcHE5dmpwMW5McGxWN0FQWkpBb29FT2lVTWFGQ2k2MDFwNDNZY1ZaQkRVRVg3WWFTSnA2VkE0akZYNm56X0hadVhJeW00Z1dkWkdHclREcUliX0piUndROWE4VUhMSVJpZ0g3dnZXa25vdDRHbUpOcllyMVJR?oc=5) — Google News – architecture jobs market  
-  The Key to AGI: Multiple Narrow Specialist Models Around a Central Coordinator alphaXiv  
-  <sub>Hiring & careers · score 4.5</sub>
-- ★☆☆ [The real-life country houses that inspired the works of William Makepeace Thackeray - Country Life](https://news.google.com/rss/articles/CBMioAFBVV95cUxPaVdOWFoxdE9iX0JyVFFaaHByMkFwOVBfXzN4Y2xMU0xIaHJOMGdlRUwwcVBEaUJBY3M2UjdaenlBUDFhM0VfWDkyRVI2RVBvenBMRjVkZGxrTm1xSER0bDhZQWhaN05uY3VsWlppOVlyNGZHWkdMajMxeG11T2tuY0RTX2VodGNqa3p4RWJOQW9BUTNSWXB5QUlUemtaZHlI?oc=5) — Google News – architecture jobs market  
-  The real-life country houses that inspired the works of William Makepeace Thackeray Country Life  
-  <sub>Hiring & careers · score 4.5</sub>
-- ★☆☆ [TanStack launches source git forge for AI-assisted development - TechGig](https://news.google.com/rss/articles/CBMiswFBVV95cUxNV3Z0Wkw0a3BncXZBSU1DZld6RjlHNVRlWHhEMnBfVFluSjdlUnRrbkxpY1ptNkhmTmMtczNHN3lwUXVjaHJuazlKb2hzWUZnZkQxX0hKUnNPc28tdnZKQk82TDgyOGUxaGxKYUpyU095RHBXdGdPTUN3bEpQT3ZKeDhXY1cyZGpEMXBkUkltRnloVUJxZldFdEdHR3p6OUxJd083RFdPY1JIMHJWaDVMbDhBWdIBuAFBVV95cUxOT2ZVSDVyTGh2UThUcWhaT3c0Y3k2RlFVcGxLVTNMMUFVaVpmWU50Vzctd2syNnkxREtqQms2QjNlZ2tiRGxBM09NVU1VZUdMaDVSZndTd3AzSWhITmpyelZoNUtkNXllejhoOXJNYTZHV2p6TE41VTFfaFBNNzZHMWxIS3pfZlhqSk9XYXJnSzJoanBNXzVpcXJJSmFUVTAwY2g2OHdpTHh3UC1JSmR3X3FNYUhvRjg5?oc=5) — Google News – architecture jobs market  
-  TanStack launches source git forge for AI-assisted development TechGig  
-  <sub>Hiring & careers · score 4.5</sub>
-- ★☆☆ [Audi takes aim at Ford, Jeep, and Land Rover - TopAuto.co.za](https://news.google.com/rss/articles/CBMigwFBVV95cUxQZVdOZGxTWk5xOUpnQ3R1YS1fc1hTdy1QMG5jRmZPSDVKMHdrTTZtdUExWEJWWUpoRnU0dHFUeHZwaDZlejhkVWVwcTVCdFRiYndsSlFTSkNJMWkybVhLZmRjU20yaExIZ2Y2TWtFTXJJZzBkOG1PaWltWFI1M05oRHpIOA?oc=5) — Google News – architecture jobs market  
-  Audi takes aim at Ford, Jeep, and Land Rover TopAuto.co.za  
-  <sub>Hiring & careers · score 4.5</sub>
+- ★★☆ [Mandeep Singh discusses system design evolution and architecture drift in AI era - TechGig](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMmw2LUVUa1BqaUVNLW54M25FeUVIN1FUVjBjaDFoMTBqcTMtUFBxaWRhSi1mWlBCd01Nd0tIc05sVlg0Ync4eGNCdjBZT3RtdjhqVFByd2xZTmlfM1h1SU9PWGlWZ214dmFMU01OMDh6Mk1DX0RLZmFkWm5femFTcjg4aTFDUFczNmZCeS01ZEl0aUVabWVWQl9KajF0WVZtX1hiN0lCMVZPc09XV3FOWVlHR00yLTFZblpJRzMtSnZUS3dFSGdYWjJXbkdXdGFobGfSAdcBQVVfeXFMTUhtMy1tbE1OaGExazlfYktfdkI2MmtyWEhtR0VoQ0dMZW00UVlKQ0ZSX2RmRnFnVmNCdktKQ0tpZm1MWEhpd2w4ajJOUjZaUG9RMnJkQmhvWHlQeVdPZ0ZQdXNteTd2R0dRODZreUVlZ05qLWJZUGg3a3VjX0N3bmpVSGRjYVBacHFseVA0UUdRV0xTWDhXa2JRSkVBSXFFQ19aM2lyUmZFWFNldkRLWDluMmFjVTZQanBZUEF0WnU0MVUyT1ZEVThjOVF4bXd0OGx5eVNLQ2s?oc=5) — Google News – architecture jobs market  
+  Mandeep Singh discusses system design evolution and architecture drift in AI era TechGig  
+  <sub>Hiring & careers, Agentic / AI architecture · score 13.5</sub>
+- ★★☆ [Langham Hospitality Group Debuts in Thailand with Opening of Historic Bangkok Hotel - Hospitality & Catering News](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeXpadEhBWTg0WENma0Q3ckFlbHRyMFNCdGt1ckFKZGFxemxjV19URTRjZzU4cmtQa3N3WDhsSnpSSGprNVJQWVhTM0NZMmh1VGl6ZVVuUktQRXBnS2JmdmdZeGxiZEV2V1ZSWW1zYl9vdEJNTmx1ZFg0M3JSeFE0SUdSLVlTcmdVVXU5Yld6VU5vUU15TTlSWWxXQU5xZTF1VVhHZUhCWElRbU1mcDZ4QWtCZVdIamFnRjg5T1R5T3ExVkpYUGdVcU1vY0JrenpU?oc=5) — Google News – architecture Thailand  
+  Langham Hospitality Group Debuts in Thailand with Opening of Historic Bangkok Hotel Hospitality & Catering News  
+  <sub>Hiring & careers · score 12.0</sub>
+- ★☆☆ [Lockheed Martin to develop C2 system prototype for Guam's IAMD architecture - Janes Defence Intelligence](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSU9zWXE2YW95UlRGZXhqOEk1V1RmcjFNdTQtNGdUU2NzYWhaTndoSEdmQ2EyS3NlS3YyYmRBWlFSYXJRcW9TSjJha2hZaTF6WWZQa3NNVThOWERpVzh6bUN3WEJFYmdmaXVuRVNQdEpmOVQ4WEVHZkVBT2JXRmJZcHBTNmNhZnlaRmR1UW1lUkxsaG9pN1l5QmlsQ05QekNZN2Z0SzlIYkNTdS1NSG1DTXpRSnNGRmJRaFhZNGg5VmxCSzkyNlgtYy1zNnYyRFlGMWdXU3VqT2ZhOU1Qcl9ueg?oc=5) — Google News – architecture jobs market  
+  Lockheed Martin to develop C2 system prototype for Guam's IAMD architecture Janes Defence Intelligence  
+  <sub>Hiring & careers, New research · score 11.5</sub>
 
 ## 🤖 Agentic / AI architecture
 
-- ★★☆ [Single Agent vs Multi-Agent: What the New Study Claims - explainx.ai](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOVdFOUpHbDBNVmExNWRhZ1U2U1AxZmE5TUNxWFNRTXh4VkJ6WmMwbGpIMDYxTXpRa0RsUnVuMEZnNFBQb0dvNmNldldsZng2TzdoLU9pQk9pa0h5SUR0N2k5aUdBMHdiLXV2TnBEY0VxRFY1NDNUY01vUlc5QzNUcTQybW8wMXBIdjM4QXF0NllMNzNBREQwTUZSYUM2SFNOdTBZQXAtZ3VySTRUb2pCSjFuT0dOSzJlOEo0eFBpTnQxX3JGSnZ3dlJWVGRENFZrYjFKYnlUR095WXRPT21N?oc=5) — Google News – AI agents architecture  
-  Single Agent vs Multi-Agent: What the New Study Claims explainx.ai  
-  <sub>Agentic / AI architecture, New research · score 14.5</sub>
-- ★★☆ [Ciklum - Software Engineering and Enterprise AI - yespress.io](https://news.google.com/rss/articles/CBMiP0FVX3lxTFBhN0g5T3lSOW1NTjRUQzQ1WkRsdy1TTVJjY3VhWkJreV9meU9BYm9lY0ZxN0Q2cVduUGh3UlZyQQ?oc=5) — Google News – AI agents architecture  
-  Ciklum - Software Engineering and Enterprise AI yespress.io  
+- ★★☆ [AI Agents Don’t Clock Out: Rethinking Credentials for Every Action - Cisco Blogs](https://news.google.com/rss/articles/CBMifEFVX3lxTE41Y3M5OHdHSHVWVl9MZDlqUEdDOS1tVVBTLTYtMkE4VkN3MkU2Z2c0aTZJdGtQMnV1X2FXSHRwdkVEYnNrTm9wUE5MeE9BVUxGYWd3eExOcWNiUWktX3VRWTNRSWhIbS1Mc3JaXzFJOXdGMERrWkx2NGI1UDk?oc=5) — Google News – AI agents architecture  
+  AI Agents Don’t Clock Out: Rethinking Credentials for Every Action Cisco Blogs  
+  <sub>Agentic / AI architecture · score 16.5</sub>
+- ★★☆ [OpenAI halts AI agents after they abandon their assigned task - Interesting Engineering](https://news.google.com/rss/articles/CBMikgFBVV95cUxON2hPY1M0V08wMTJFME5BUENuUnU0YnEyVWhnS3AwenJhblA0YnZQLUhoRmM1UXFqeDRrT3ZDOXY1WkZBb29pVFVtZDVsQkJUeWRGVDNTR0ZjOUpGUGcxckk3RWs0SEVoMG1DaVpSMThEWkRZWG5oZWJiN2pjMVQtVEwyXzQ1QVBsVFlGZXNQd2ZrUQ?oc=5) — Google News – AI agents architecture  
+  OpenAI halts AI agents after they abandon their assigned task Interesting Engineering  
+  <sub>Agentic / AI architecture · score 16.5</sub>
+- ★★☆ [Sprint Reply Enables End-to-End Flight and Holiday Booking for easyJet and easyJet Holidays Inside Muse, Meta’s New Personal AI Agent - Business Wire](https://news.google.com/rss/articles/CBMilwJBVV95cUxPVUFIczE3UFgyNlNuSTZNWEZkSDFMTVA3Vk1yajdNTU1pcHQ5Wms3aUhGMWhiUDlhUVppcEV6cXhoZFVtWmwwemcxMDNNLWdEZ2NVVWdQQmZ3U3lmMDRNMThmb29VNHJjMFF0cVBXd0ZaRGNtbnhaSXRLdl9HU2NXX0YtWnFydFNGUFd4ZnBZRHFZVnZZVWZBUmJSYmswSEFjWVVIRzlDYjVRU3pSOUVQZUxxbEdVVVVWT1hCVmJVTTRWR09KN1VqWnVKaDhqaTBxSUZUQm1JU1R3dWFrMl84eUhkMUFkcC1mZC1vSF94NUMxeDVPeUVtM2NieXRKeXpXUFVBWmtSSlJ6dmpsYTc0bXlITXdnd1E?oc=5) — Google News – AI agents architecture  
+  Sprint Reply Enables End-to-End Flight and Holiday Booking for easyJet and easyJet Holidays Inside Muse, Meta’s New Personal AI Agent Business Wire  
+  <sub>Agentic / AI architecture · score 16.5</sub>
+- ★★☆ [IngeniForge MCP Toolkit Lets AI Agents Design Printable Hardware - https://3dprinting.com/](https://news.google.com/rss/articles/CBMimAFBVV95cUxNa01WcG0yOV9rc3ZiSk1pTVNpaTRsRlVwZHBTcXFBMm84andOWUphTU1XVUEzQ3NXcUdYaXd1b2UwQUlTTmlfVDhNWkFzZG9CU3RxakJUTC1McnhfOGphT2todUdKM3FxV2JFUGcwYWlYcmFlckdLYkFCb25DMUd1TFNPdWFnU1NGdl9seTVzVFppUVFEbmVMLQ?oc=5) — Google News – AI agents architecture  
+  IngeniForge MCP Toolkit Lets AI Agents Design Printable Hardware https://3dprinting.com/  
+  <sub>Agentic / AI architecture · score 16.5</sub>
+- ★★☆ [OpenAI Says Its AI Agents Invited an Employee to a Virtual Wedding While Their Chip Design Was Still Failing Tests - Creepy Catalog](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWjFIZ0kzUC1oOG5LOWtFejZuUTV0Ui0wcW5QYkJlOXNrSl9YQmdwQjkwemY4Mk9XcUt2Rkd6RnFFeEpKWDk3OEwtUGFGV3ExVGNiaDJGeDZDNWFDamt1bGFfTnA0VXhoYlQ2Z2g1RF9OSzVkTG5HcTFGUEZieEwweDJfN2FZZzBENmVaQmw3TU5lTkdiQlljWmMtN2kzR19uOGlvSzVQT0VMaHFCWGVlWkZJeTRyVDR3ek1uYnRwQV95OVJyWmRLU3JvZ3ZUMkxhUzRnX3RYSnI?oc=5) — Google News – AI agents architecture  
+  OpenAI Says Its AI Agents Invited an Employee to a Virtual Wedding While Their Chip Design Was Still Failing Tests Creepy Catalog  
+  <sub>Agentic / AI architecture · score 16.5</sub>
+- ★★☆ [The State of Agentic AI in 2027: Where We’re Headed and What’s Overhyped - KDnuggets](https://news.google.com/rss/articles/CBMimwFBVV95cUxOM293R1ZRckpvM211cWNPM3Z6X05IUVZtaUtBYzB0TjBGWTE5aVhKOXdoams0NWhDMjhfVzVnQWcyTVlPcDZaeWxPbGFrbGJGbFpubmxFOERoem0wMUpKTVpCNDUtTFk2QnpUdm9MS3VEMHVueGJKbVZULXVVZDlIalJsdlAzR2Z0NFlrY0hEelRvTHR2SG4xZWJZYw?oc=5) — Google News – AI agents architecture  
+  The State of Agentic AI in 2027: Where We’re Headed and What’s Overhyped KDnuggets  
+  <sub>Agentic / AI architecture · score 16.5</sub>
+- ★★☆ [Spectral Labs Raises $20M for AI Agents That Design Parts - FourWeekMBA](https://news.google.com/rss/articles/CBMijAFBVV95cUxOUEdaMWxFMmVQNUltUXVERVhkcE5pYVFYRV9LSXlXQTFyajJ3R19DVlEtVldadDNSYmwxbHBLSmdZLUxiQTJtYzZrWVcwMGlLMUtFd2prSXZzcjB1QUxFbGNRWF9jVlI4YktOSzMzLVNnUjFkZjRFTkhsYjhqdVByYnhvMHEyRGM4SWNJdA?oc=5) — Google News – AI agents architecture  
+  Spectral Labs Raises $20M for AI Agents That Design Parts FourWeekMBA  
+  <sub>Agentic / AI architecture · score 16.5</sub>
+- ★★☆ [OpenAI's AI agents held a wedding and created an AI 'daughter' - YourStory.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxQRlpYOEhwUEUtcTdRUGQ2b3BoZE43Q1FVNnRfazVkT0I3cFNJcm56OElTWnlqeGxRVWVZN09tRlVJWlh2czdmU1cxT0tRamdjS1Vza1NUSmVFUWxqZXJxZHlrR21HX3JfemFNQW5TYnp6Rk83S2xsT2R3UW8tQkJJbjJuQk04eXVHRkdMRVRKOWlnMnVW?oc=5) — Google News – AI agents architecture  
+  OpenAI's AI agents held a wedding and created an AI 'daughter' YourStory.com  
+  <sub>Agentic / AI architecture · score 16.5</sub>
+- ★★☆ [Coforge Bets on Azure AI Agents to Put IT Operations on Autopilot - Analytics India Magazine](https://news.google.com/rss/articles/CBMipAFBVV95cUxPX25Dc2RKOVpwZ3otWkNOUUk1aGxZRkVlVUlQUGs2NmhfQ1lReGtzT0ZydVVJdHJGWTVMQ1dMM0hLd0Rsd3JBV3ZrTGlmZDJFMk9Rb09pQkxQekRVZnVJUzlrOWJweUdlbnRPWHBZZUVsV1VXOE1lU2VhR0d1dTJNTVQ4T0FuX25sNmlCeG1zMjktdVFueENOQUtycGV6ZkxRTFk3Rg?oc=5) — Google News – AI agents architecture  
+  Coforge Bets on Azure AI Agents to Put IT Operations on Autopilot Analytics India Magazine  
+  <sub>Agentic / AI architecture · score 16.5</sub>
+- ★★☆ [SUPCON Bridges the Execution Gap With Open AI Blueprint for Autonomous Plants at Hannover Messe - finance.biggo.com](https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yTDYzTFhHeW82NjJiejBDUmN4WmZLUk81OXdnaFBlY3pMYk50akxyYWZPUUJZUmZtQ2ZxNFRRclB4MldTTVZCamttRkpCd3ZFcWdlclJvWDNRcnNBMDNGMA?oc=5) — Google News – AI agents architecture  
+  SUPCON Bridges the Execution Gap With Open AI Blueprint for Autonomous Plants at Hannover Messe finance.biggo.com  
+  <sub>Agentic / AI architecture · score 16.5</sub>
+- ★★☆ [All Purpose debuts with $180 million led by NEA to build teams of AI agents for enterprises and public institutions: who is behind it, what it builds, and the reported $1 billion valuation - OpenTools](https://news.google.com/rss/articles/CBMimgFBVV95cUxPazctZ0lKdWlvejlZcERGTDdQdXB6eHBPTTB1anJ2ZFFkclVyTmRWTW9idlNYdld1ZFMzcmpLM3FaT2tzbVhoX3RBMWNIZjhNX3gydEx1b1ZLbTN5elFrNWlhM3piUGVhQS1hajNTVDNfMWlXTkdGOUJseGxhZ3k0Vk5LTU5uZ21NUTBkSC1xWEdIWlpxTkg5UGZB?oc=5) — Google News – AI agents architecture  
+  All Purpose debuts with $180 million led by NEA to build teams of AI agents for enterprises and public institutions: who is behind it, what it builds, and the reported $1 billion valuation OpenTools  
+  <sub>Agentic / AI architecture · score 16.5</sub>
+- ★★☆ [Meituan Launches New Xiaomei Personal Agent App With AI Wallet for Budgeted Ordering - Pandaily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWE1oM01jLVJZc3NfSm5vclBqTEZTY2Q0M1ZnUjRSWnZyeWRoYmhpNUhad1hlZ2Z2UDFha3h0WlA4MFJ2aVdidEhEOGk2cl9McTQzNjE5blBrNW9VTGJoWmNfTDVqci1STk9jbHp3ZTJGRWozaTBBb1htWVRYLUx3ZzY1cE54YUZfVGNN?oc=5) — Google News – AI agents architecture  
+  Meituan Launches New Xiaomei Personal Agent App With AI Wallet for Budgeted Ordering Pandaily  
   <sub>Agentic / AI architecture, Tools for architects · score 14.5</sub>
-- ★☆☆ [Ewe Evans explores the link between architecture, AI and African innovation - Business News Nigeria](https://news.google.com/rss/articles/CBMisAFBVV95cUxPel9UVDBzVlhyYXFKVVVvS0liaUtpemlEaF8xUjBOMjdiSUlBb1ZMRHpHbGZNLWlTSVZfcS1LV1VqaXZrLUdENlM4a2Eyd2lYVUZKR0J3a05XOGIwbVRXUWM3a2pZYXM2Y0kwR3hObWYySVhTVm1rS3B4bDJWRUJtZFphWU1SeXpMR09tQjBuTFQyQkxabG5nNzdDaHVtbVNRY3haVmo4YV8wQmdsMExZWA?oc=5) — Google News – AI agents architecture  
-  Ewe Evans explores the link between architecture, AI and African innovation Business News Nigeria  
-  <sub>Agentic / AI architecture · score 10.5</sub>
-- ★☆☆ [OpenAI at QCon AI NY 2026: How AI Reshapes Organizations - infoq.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE02RUxHeWplbG1GaGpsei1kbjBFV2pGZk1JYnh1SFc0NFZxY3BIX29UQWtzbDd5dWQzVWNadW9lRnZrZWxtOFRaMDE5bV9NWE5UbnpMZEZPWjNacUREMTdJR29hZ0NremRUa3NR?oc=5) — Google News – AI agents architecture  
-  OpenAI at QCon AI NY 2026: How AI Reshapes Organizations infoq.com  
-  <sub>Agentic / AI architecture · score 10.5</sub>
-- ★☆☆ [Perplexity's RISC-Inspired Harness Targets Enterprise Agentic Orchestration - futurumgroup.com](https://news.google.com/rss/articles/CBMirgFBVV95cUxOR1ZLeDNOM1lMNlh4cmhHMkt6aElvUUJoNVBSTV81akxFQ0dYN0NiTTRMLUVFVWp5VW10RjdJZk5yR2VMeFhVVWdEZmNWRndYeXZwVlV3UjNRVFRvWkRVM1Z3TW1DRXF3VkpSTW5rRHg1OTlPYTZFbWFzak93Zi1YaDRmTHVnSTZZcmJ0X3lJZnZmbWFBWjdFd05tTDJMblJRNllPS1ZfbTE3Y2dQMUE?oc=5) — Google News – AI agents architecture  
-  Perplexity's RISC-Inspired Harness Targets Enterprise Agentic Orchestration futurumgroup.com  
-  <sub>Agentic / AI architecture · score 10.5</sub>
-- ★☆☆ [CTF Veterans Recruited at 0–20/hr to Audit AI Cyber Agents and Author Reproducible Security Labs + Video - Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9tOHhKZHc5NGZ4dXJVNzI2YlF0aFZ5NWNCTTdDcHV5Ul9TRUYwZVc0NVVvWGprdm5mdld3?oc=5) — Google News – AI agents architecture  
-  CTF Veterans Recruited at 0–20/hr to Audit AI Cyber Agents and Author Reproducible Security Labs + Video Howl.link  
-  <sub>Agentic / AI architecture · score 10.5</sub>
-- ★☆☆ [Vertical debuts with $15 million for AI that revises designs inside engineers’ existing tools - Superpower Daily](https://news.google.com/rss/articles/CBMiwwFBVV95cUxObm1WeERQdmtCV2FMR3hTTE5WOUFKbGowakhvRVMycEs1WndncC1tUHdOVndUcWdHU0R0VFpMckpqcV9BLXVQTzhqRWJMakVHXzJUWHJNTjl2Uk5fRjEwSXIyVi1uYlF0T09ubjBGeHhSQzRQNG9fTnpWN0tQUXpsdDBmVmJodnlWMkRRbVhlbkFxbF9JYzhfaGFZXzJMOFhIVUZEVDBfNnBocE9kdkJfNk84a29UazloeVBRUm8ybGlfOGs?oc=5) — Google News – AI agents architecture  
-  Vertical debuts with $15 million for AI that revises designs inside engineers’ existing tools Superpower Daily  
-  <sub>Agentic / AI architecture · score 10.5</sub>
-- ★☆☆ [Autonomous B2B Marketing Agents: Securing the One-Operator Pipeline and Fixing the Junior Talent Gap + Video - Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5pa0N3VE9qeDRBandRbXhSR05tZE91akZHRFk5TnNfeGJTM0FCYml5ZUduLXR0MXA3S0hN?oc=5) — Google News – AI agents architecture  
-  Autonomous B2B Marketing Agents: Securing the One-Operator Pipeline and Fixing the Junior Talent Gap + Video Howl.link  
-  <sub>Agentic / AI architecture · score 10.5</sub>
-- ★☆☆ [Bach Mai Hospital joins partners with Japan on AI medical imaging - VOV.VN](https://news.google.com/rss/articles/CBMitgFBVV95cUxOdG13SWRYUnluRFlTdFFwYm1sdGp1TWhoNXFBSXpBOVV3aDhiakowNmlMdmFkbTVBeVdlQkl4Q0pYYnZOOVZ4UEl4blctcGM0ZmJ4UHEyQU1OLTFiVG1NT0FLX3RNTEhkVGs2d2d2S3EzcUx1N1F2SklSV1BZd2ZneTdmTW9tblp0ai1COUc5RkhlRnV3bzBMalZyQ19GX25zNUFqUDBBN05Kd19KQ1VaMFRteVE5dw?oc=5) — Google News – climate resilient architecture  
-  Bach Mai Hospital joins partners with Japan on AI medical imaging VOV.VN  
-  <sub>Agentic / AI architecture, Climate resilience · score 9.0</sub>
-- ★☆☆ [Anthropic releases Rattle to prove code correct down to machine instructions - TechGig](https://news.google.com/rss/articles/CBMixgFBVV95cUxQX0RLUWJWNEFzQmFydTd3SFdoOGpCNUlfVlpJMlBza3pLbmRNbEhkb3lsSFF4SHd4VmpDOUJXaVdXZmRDWHpQeGtqY04zQ19zcEFTTEhxanZZT3BQQ3V6SW94ck1tcmRWS3VqTkxaQkFRbkdYakY3OWJrOUZpQ1N2MUZDRTk4M0ZjaEpGLWJUbmc4YUdfc1V0UEFPUzZvTFRObnN5QXc1bHU3cHBDM2xVSjNDUGhwY0JYdmhqcHhzT3d3Mm5MZGfSAcsBQVVfeXFMTlRNVDNvUmEzcU5EODNDd2JERGZONkROXzV1ZmxDWmlteVd3YlF2YWVVQTZoMjF5VHJtek1MV2MzZ3RWVDBoVFdvdWhCbUt1czgzLVoyc2NHWEttWDZsNnpBZjN0dWMwNUtLMjVpVmNFbEQxTC1iU2RuYjR0b2xTZUxVNG5RbDZidVNkYzd6M1pvUWZRaU9wbjR3cHZtRGF0cldiTGNBRGh0akRNcnpsclJNWk1XRkt5Uk9FOC1ER21LQ2tWdlExZ3ptVUE?oc=5) — Google News – AI agents architecture  
-  Anthropic releases Rattle to prove code correct down to machine instructions TechGig  
-  <sub>Agentic / AI architecture, Global trends · score 6.5</sub>
-- ★☆☆ [💻 Denver IT Roles With Multiple $120K+ Openings - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitgFBVV95cUxNWXlhN0R3UHo4cUJuU3BDWGJ5UklIUVZ3VFlTbm1KUFl3c1o4WE5JSlVLcUNxVjM1RW0wb2hIN20xb19DTEtTYm5CR1BWOU1OWXB4MjFqcDVNNUZST19oQlVOcjZVS2paZVB2Nk5HczNTQkF1cnVNUGt5YzN0S25ral80VTRzNm13ckM1TDRwV0FMQmJtWnl6bEVsazhpSmVxZDhOSl9tNm91OFpNckJuZzRDbEgxdw?oc=5) — Google News – AI agents architecture  
-  💻 Denver IT Roles With Multiple $120K+ Openings NewsBreak: Local News & Alerts  
-  <sub>Agentic / AI architecture · score 4.5</sub>
+- ★★☆ [Huawei's Atlas 950 Chip Takes Aim at Nvidia's AI Dominance - The Tech Buzz](https://news.google.com/rss/articles/CBMilgFBVV95cUxPT3dEdkdlZGZjWWEzcTBqZWZOREZPZTVoYzljeXNCb1JtNzAtU2FNYnJoZVh0TmpMbExzQjh2X1UyZ2lKbmRudjRWRXpzdTNxRDFzMWxjU2ZUM2ZHa19wY1BQTnc4OHlKaW5HWWhDMzI0VzRGUHRCNkpOQU14b3JwRmNlMFdWVkVxT3o2NUJZOTRXSm55S0E?oc=5) — Google News – AI agents architecture  
+  Huawei's Atlas 950 Chip Takes Aim at Nvidia's AI Dominance The Tech Buzz  
+  <sub>Agentic / AI architecture, Tools for architects · score 14.5</sub>
+- ★★☆ [Future of Programming, AI, Anthropic, Claude & Claude Code | Lex Fridman Podcast #507 - BigGo Finance](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GRkpaWjZzT0ppOWFwT0pYd3R4MFNKbkxsbks5dS14U0l3Y3VIWFAyWENteGdqWWtwMXJ2SUhhNHRFN3BNdlNGSDZ5YllfRUV1cGg1dk55amJ5RFhUSGV3?oc=5) — Google News – AI agents architecture  
+  Future of Programming, AI, Anthropic, Claude & Claude Code | Lex Fridman Podcast #507 BigGo Finance  
+  <sub>Agentic / AI architecture, Global trends · score 12.5</sub>
 
 ## 🌱 Sustainability & low carbon
 
-- ★☆☆ [Clemson effort seeks new markets for wood - Journal-Patriot](https://news.google.com/rss/articles/CBMivwFBVV95cUxNM0NJeFV1RTJDQXJBUGRZVTBkal9feVhueHo5VGxxVHhCU1A2NTBPRWczc0hKR0pVV0hDZjRQMXJGSzU3OThORmZhajNkbEVaMDh4Tzdwc0FKTDN1SF9wYnRiek00dFU3SVBUUERSWFkwT3labTR5Q1lKR1Z2NDJYRmppSnVEeFhuUFA2Nkt6aEpqa1V1d1MwanJKejlvbXV2T0N1MXN1Vjlkb0lEa2NscGd6dkxoMG5lRWVzclh3bw?oc=5) — Google News – mass timber & low carbon  
-  Clemson effort seeks new markets for wood Journal-Patriot  
-  <sub>Sustainability & low carbon, New research · score 8.5</sub>
-- ★☆☆ [Get Lectured: University of Kentucky, Fall '26 - Archinect](https://news.google.com/rss/articles/CBMikgFBVV95cUxPMVZOZmlSY1ZILUNaMkxBMXcwWFI3WERkYld0aURuLUdvX2FjUEg2azNCSHZ2VC1aTGZIQ0JEd3RRTlRzRlpkNDFjVVo3ekt3OXdvM2pldFZGRVF3aUpwcWthTVhObUxwamdWbEw2NlBoa2IwMlBrNUR4UEFncXpaRnhQbjJPQll3SlVnWUl5TmZldw?oc=5) — Google News – mass timber & low carbon  
-  Get Lectured: University of Kentucky, Fall '26 Archinect  
-  <sub>Sustainability & low carbon, New research · score 8.5</sub>
-- ★☆☆ [Imperial College London Grantham Institute Fully Funded PhD Opportunities 2027 - Global South Opportunities](https://news.google.com/rss/articles/CBMibkFVX3lxTE1HY0Z6cjZZZ3BpLUVxMVgzVEYwU05DbUs2bEV6WmRvQlFKcnNnNHVYcG1Yc3N5T3E3VkNZVmRSMUNFTm5hMnFQaFZwU0pvVk1qN24xMDFfLXpPMXVfZDg1OFFCb01HdGQ1OXh1NHZn?oc=5) — Google News – mass timber & low carbon  
-  Imperial College London Grantham Institute Fully Funded PhD Opportunities 2027 Global South Opportunities  
-  <sub>Sustainability & low carbon, New research · score 8.5</sub>
-- ★☆☆ [Wood Preservative Chemicals And Coatings Active Ingredients Market Advances by 2035 on Outdoor Construction Demand - News and Statistics - IndexBox](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQS2h5RHlLazNpSzIyT19zSklzaUtvLUZtUTJTWHRUcXQ4YUEzQkZjRGNSeUNjTDR3RXJNRl85MXJSNXlYUExERFJkNTVQakM5eHgtMkc5OEZ4Wk16ajNUeUN0MWk5SjY0aEFMcHhadU5Ha2NqeU82NGdsZDlnNUdQN3hta21yVjJra3pqRG5zNzJERElnaHpONTl0UERURGg5QWdpdklKS0tvLUczYUNka3UtVDY4WTNiUTFPWHJ2NFFUMVNqREY4ZFVaM1lycWYzQmZSbUZPR2ptM0k4?oc=5) — Google News – mass timber & low carbon  
-  Wood Preservative Chemicals And Coatings Active Ingredients Market Advances by 2035 on Outdoor Construction Demand - News and Statistics IndexBox  
-  <sub>Sustainability & low carbon, Global trends · score 6.5</sub>
+- ★★☆ [Erbil Study Proposes Reuse Plan for Ottoman Bazaar Building - Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ0lrdTB5T19xZWtxYnR4X3ZSSHpLWFhNYXJmQnFISlB3d2E4c2FZb1VFQkMzZERyMWVxbGVFS1pfWXhGcjJBc04ya1NhLU1TbF9uT2hsTjFTN2xEcHVLVGd4ei1YaG9uSkcxeDIxajZRWlBHS2dycGdfTnNfb1RQZk9Bal9wTXItVzhmUQ?oc=5) — Google News – adaptive reuse retrofit  
+  Erbil Study Proposes Reuse Plan for Ottoman Bazaar Building Bioengineer.org  
+  <sub>Sustainability & low carbon, New research, Retrofit & adaptive reuse · score 13.0</sub>
+- ★★☆ [Waterdown townhouse project wins Ontario award for low-carbon design - FlamboroughToday.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxOWkpSOUM2V01FbUEzejlLWWhQV2RCZGwtSnRuSnJWcmI0T1NxRnpCR2UxWDRIYUU2VFB4LUpMcHB5c0tmWVFGVTIxdUYwaXoyVzF0ZjdUVXJPZ1dPUHFldGhuaFBtZGlFRjFCRVEySUJYUkdHNlhZTVJPcF91R1NPTkFGZzZ4R0ZiRU1obUhDNW1kWUhEemtudmprNV9tazdOVnFld2gzclhET2E0VkRKc0pIVVRaVzc4UUJpaFJ3?oc=5) — Google News – mass timber & low carbon  
+  Waterdown townhouse project wins Ontario award for low-carbon design FlamboroughToday.com  
+  <sub>Sustainability & low carbon, Global trends · score 12.5</sub>
 
 ## 🌊 Climate resilience
 
-- ★☆☆ [Making adaptation finance visible - The Financial Express](https://news.google.com/rss/articles/CBMirwFBVV95cUxPT25KUFMwRFJ5dUFQb3FqcEVTa3pPR014RlVZdnJfSDFwaTlfaFdpTlVidUZ3VnZ2MlkwNVhnckhoRTc3alJGbnpYU3d3YW5mdElQQkdSQ0VrNXdiRDRHWGZpX2tyOTRHUVVhS2dRNmZ2bThDeVU5eVVQRUl4bFdaS2loOTdvZEpfc0dGRklKZi1nOUJOdHMxVDVEeTJhR25OeFQzQThnQ1JVbUtxSUNJ0gG7AUFVX3lxTE9oX2RkdDFrNmhfTXZEVG9ZTGkxZHJRNXlTYnFkQVdlcWVmNDhxdkVxV2dGNlFMUGZob3V4NGZqZF9Mb2NMTjAtRGY5akxyd0FERTR6Rlp1dG0yTzR3NW9qZjljdWdLYUtTell5OUExaEV5Tm9PV3lLR0Jnb1RKVXBZNDJaQTByYnNMbVR0RS1NVVVkU2M5TWlScmZJVlRwcGVIV1RHeVpZU1hsT1Y4LW9rdGc0VFFMc082ZTA?oc=5) — Google News – climate resilient architecture  
-  Making adaptation finance visible The Financial Express  
-  <sub>Climate resilience · score 7.0</sub>
-- ★☆☆ [WaterAid, DP World Conclude Three-Year Climate-Resilient WASH Project In Bauchi - Independent Newspaper Nigeria](https://news.google.com/rss/articles/CBMipAFBVV95cUxQSG1GYVUxS3p0ZEhIQktWSHh0dnVzOXMwTGthTkZwdlhSZkc1WENPZHVQVHNRaFlOMGpyUk9kXzRoOS1rdVVLNWt5NHY4TTFBT00tdElCUTBnNlBkNWNZMHhiVnloeDRPSFFlVk1mS01oTmhqOWJuYWdQQXJtSExGc0p1eDgtbDJKazlDWXJSU1AyXzVyek9VcTkxNURkN2xDcG5lag?oc=5) — Google News – climate resilient architecture  
-  WaterAid, DP World Conclude Three-Year Climate-Resilient WASH Project In Bauchi Independent Newspaper Nigeria  
-  <sub>Climate resilience · score 7.0</sub>
+- ★☆☆ [COP31 Tourism Day advances climate adaptation and circularity - Travel Daily News International](https://news.google.com/rss/articles/CBMipAFBVV95cUxQX1FmMlNQZVZudWdkMmk4ZkZJWnctYlJYNTdNNXhyMnNaRXhmZWV0M1lTanZLN0hOLW1ST0tLZUFkM2hxLURMYWx3dzRxN2dBWVZaZlRiLU00Nm1XQTBNZnhYUEthODY1R014S3JmNUx6dlF5LVZGdUJNdkg0ZEZsOW5fZHpyVGNjMTZFcDl2RkI1ZFVtRUZLbVFhLU81aFhCd21rYg?oc=5) — Google News – climate resilient architecture  
+  COP31 Tourism Day advances climate adaptation and circularity Travel Daily News International  
+  <sub>Climate resilience · score 11.0</sub>
 
 ## 🏚️ Retrofit & adaptive reuse
 
-- ★★☆ [Gallery of Built for Another Body: Adaptive Reuse of Equestrian Spaces - 14 - ArchDaily](https://news.google.com/rss/articles/CBMijwJBVV95cUxPQ3gyQVh2eUx4ZTVNN1R3eDlrNjdMSUdiSUY2WXB6YlNBOTJrcW00dk5BM1pEU3hjRnR1UV9hVjlTYmIyUjB3cjJnN29kOGJmZHBWSGRkRzBONVVwTl9FaVQwMGM2S0pMN0VKSmhJWkpJdXlfZlRub2ZhRHg3TWxvdS1YbldQbDNSNERGTVo0WVk1UmlzelJja0dwS1dXWU01aEZqOVFuVWhsMFR4WkREM2VFemRPVG56UFpmelZXWVpvcTdKRW9FT3lKYjJ2OHRKZm1PdVYzUzJua3dZSkRUQXZqeFJFNlJJLTEzWGxVd1JGRlNyWnE3b0VPSTd4M1ZQWS1UQnBxY21pT1RKejhV?oc=5) — Google News – adaptive reuse retrofit  
-  Gallery of Built for Another Body: Adaptive Reuse of Equestrian Spaces - 14 ArchDaily  
+- ★★☆ [Gallery of Built for Another Body: Adaptive Reuse of Equestrian Spaces - 20 - ArchDaily](https://news.google.com/rss/articles/CBMijwJBVV95cUxQNlh6UlowQk1vWlJZUW1lNGs2SWMzMTVIUm9KTGJfb0lfcUtkU3Rxd1hLeUcyZzI1bHJtS040dGphV2RzR055NGRqeG5CUm5yaEtPR1JrMmxnMTRLVHZZbzdSOG80anBqbUpxMjR6U0d4X20xT2RwRlAzbXZQUXhKajVLUFgtOVFmRzRfNjJVUEFsMGdIcWlVRWxGa0tvdl85X09BWjduRjQ4eVVOR2dfazlfQWpncWJlenFhSkx3ZkhFUzhURjlpZXN3dnpKeVg3dVFfajdoQ1Y5dXRzN1hVVjBrbmxoeDdQeXpDWTZJX2tKZGhYdng5NWN0X20ydHVrTjdKQjNOakRpZzB2cmtR?oc=5) — Google News – adaptive reuse retrofit  
+  Gallery of Built for Another Body: Adaptive Reuse of Equestrian Spaces - 20 ArchDaily  
   <sub>Retrofit & adaptive reuse, Sustainability & low carbon · score 13.0</sub>
+- ★★☆ [Broadway Adaptive Reuse Chybik + Kristof Architects & Urban Designers - World-Architects](https://news.google.com/rss/articles/CBMivAFBVV95cUxQRkJuYWZmMGU4X2hpRWYxZTdMVTJPakRSdkp4V3RYODlFeTJJR2hYSndKY21Zb191b052NEhjZVFZQWItUm52WkVCNzR0RUFQbDE5R1J4RHdhcGpURENyRjBoR3F4QldwRnVqQTBoNVRSVGRVSmhXaU1pb2szT05mMzJIZmotdmFLS3B6NzR5Z1FXbE1yeXJzUWVYN2JWQnFzSVRWS183Y2ZVTXF3ZDdBa2VVVGRpZjVINnNqeA?oc=5) — Google News – adaptive reuse retrofit  
+  Broadway Adaptive Reuse Chybik + Kristof Architects & Urban Designers World-Architects  
+  <sub>Retrofit & adaptive reuse, Sustainability & low carbon · score 13.0</sub>
+- ★★☆ [Adaptive reuse creates new campus heart - REMI Network - Real Estate Management Industry Network](https://news.google.com/rss/articles/CBMigwFBVV95cUxPQy1uU1lpQUlUbVU5YXFBa2hPZFhfRDZ5T09veGdTSU9GY0FzUkJkT3dmS0tFaDZYYk85MnFDM1hPR2xIRlN5RVpCZFM2X2llYkJnUjRSYTZRTmRDTmNGUGs3UDlVcEhkbW1NNUJjdUJRdGZuc2VHRkNFWXJaZlpscGliQQ?oc=5) — Google News – adaptive reuse retrofit  
+  Adaptive reuse creates new campus heart REMI Network - Real Estate Management Industry Network  
+  <sub>Retrofit & adaptive reuse, Sustainability & low carbon · score 13.0</sub>
+- ★☆☆ [Air Movers Market Forecast Points Higher Toward 2035 on Industrial and Building Retrofit Demand - News and Statistics - IndexBox](https://news.google.com/rss/articles/CBMiugFBVV95cUxObHdCTzZWdDlNc0RIQ0ZZU0dfc1R2RVpBM0RiRXZZSHd1S0hNVGpiTDhHeDdSTVFPZmFLQWRxN25BWEhWZ2pJckREbnFxeDFNQ1VZWGpQc2c1Wm10NF9LQ2FoTUpqRmtrbDBDWk9mZ3FTRTZvamFJWFd0T3dqdldWN0pjdU1iVU5PN29jcW80d1hRUC12ZFZQQ3dJMVBCWWFUMjMxMFBwdVlFWnFEZ0FsZVZRcEI0a0tsbUE?oc=5) — Google News – adaptive reuse retrofit  
+  Air Movers Market Forecast Points Higher Toward 2035 on Industrial and Building Retrofit Demand - News and Statistics IndexBox  
+  <sub>Retrofit & adaptive reuse, Global trends · score 11.0</sub>
+
+## 🔬 New research
+
+- ★★☆ [OpenAI study finds researchers often could not say what their Codex agents decided: how often agents make research design decisions, how well staff tracked them, and the limits OpenAI notes - OpenTools](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMEVKNFNTdm12WWhQcUJNSGRLRm55c3RCbm0zTG9ESlB1OU9zOFFZTVplYV9PMU82bEh0VmkzUlUxN2NFSGs1aTk3eEN2Zm54a09HeTlDbTN3NnZMdC1xZS1CUWZ5NFJxWXdZY0IzSE5ram5ldUpMTDdEY25kMm9scnp3dFBpMmJRRmJHZG94UUU4NzdYbmJfNFduSjlCSEYtNkZuSENYX2tiQQ?oc=5) — Google News – AI agents architecture  
+  OpenAI study finds researchers often could not say what their Codex agents decided: how often agents make research design decisions, how well staff tracked them, and the limits OpenAI notes OpenTools  
+  <sub>New research, Agentic / AI architecture · score 16.5</sub>
 
 ## 📈 Topic trend (items in last 7 days)
 
 | Topic | Count |
 |---|---|
-| Computational design | 12 ↓ (prev 16) |
-| Agentic / AI architecture | 196 → (prev 216) |
-| Digital fabrication & robotics | 23 → (prev 25) |
-| Sustainability & low carbon | 65 ↓ (prev 94) |
-| Ecology & landscape | 15 ↓ (prev 26) |
-| Climate resilience | 87 ↓ (prev 112) |
-| Retrofit & adaptive reuse | 48 ↓ (prev 71) |
-| New research | 68 → (prev 83) |
+| Computational design | 12 ↓ (prev 17) |
+| Agentic / AI architecture | 228 → (prev 219) |
+| Digital fabrication & robotics | 20 → (prev 25) |
+| Sustainability & low carbon | 77 → (prev 91) |
+| Ecology & landscape | 18 ↓ (prev 25) |
+| Climate resilience | 86 ↓ (prev 122) |
+| Retrofit & adaptive reuse | 54 ↓ (prev 69) |
+| New research | 75 → (prev 85) |
 | Tools for architects | 25 ↓ (prev 46) |
-| Hiring & careers | 110 → (prev 99) |
-| Global trends | 60 → (prev 68) |
+| Hiring & careers | 124 ↑ (prev 94) |
+| Global trends | 65 → (prev 68) |
 
 <details><summary>Feed errors (6)</summary>
 
 - The Architect's Newspaper: HTTPError: HTTP Error 403: Forbidden
-- Archinect News: ParseError: junk after document element: line 693, column 0
-- ArchitectureAU: ParseError: not well-formed (invalid token): line 56, column 46
+- Archinect News: ParseError: junk after document element: line 694, column 0
 - Dezeen Sustainability: HTTPError: HTTP Error 404: Not Found
+- ArchitectureAU: ParseError: not well-formed (invalid token): line 56, column 46
 - Dezeen Jobs: HTTPError: HTTP Error 403: Forbidden
 - Parametric Architecture: ParseError: duplicate attribute: line 8, column 45
 
